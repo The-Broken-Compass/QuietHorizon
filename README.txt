@@ -1,10 +1,10 @@
 QUIET HORIZON
-Version 0.5.1-forever.1 | WoW Forever | Interface 16001
+Version @project-version@ | WoW Forever (Interface 16001) and Retail (Interface 120107)
 ================================================
 
 
 0.5.1 | BROKEN COMPASS COLLECTION CHECKPOINT
-- Matching Forever edition; same features with client-native API safeguards.
+- One package for Forever and Retail; same features with client-native API safeguards.
 - Shared Broken Compass editor: click/drag selection, 0.5s caret, scroll,
   copy/paste for QH1 transfers. No custom clipboard.
 - Optional companion navigation via edition-checked local metadata;
@@ -15,7 +15,7 @@ Version 0.5.1-forever.1 | WoW Forever | Interface 16001
   and viewport projection must be tested in the actual client.
 - Retail refuses secret/unknown combat data and restricted target identity.
   Unsupported controls fail closed; do not attempt to bypass restrictions.
-- See QA-0.5.0.txt and the collection QA workbook for acceptance cases.
+- Acceptance cases are in docs/qa/ in the source repository.
 
 A lightweight immersion addon for exploration and roleplay. It uses the
 client's own camera offset and cosmetic frame opacity; it never controls
@@ -116,10 +116,10 @@ high-resolution/small-window layouts must be checked in-game.
 NEW IN 0.4.0 | ROLEPLAY STUDIO
 ================================================
 Quiet Horizon remains standalone. For the full integration, install these
-three matching Forever addon folders beside each other in Interface/AddOns:
-  QuietHorizon          0.5.1-forever.1
-  StorytellersToolkit   Wayward Quill 0.13.2-forever.1
-  CampfireTales         0.2.13-forever.1
+three addon folders beside each other in the same client's Interface/AddOns:
+  QuietHorizon          0.5.1 or later
+  StorytellersToolkit   Wayward Quill 0.13.2 or later
+  CampfireTales         0.2.13 or later
 Do not delete SavedVariables. TRP3 is optional and does not require an update.
 The earlier compatible Quill and Campfire releases support source browsing
 but the included updates also support direct navigation in both directions.
@@ -199,8 +199,10 @@ These settings never control movement, casting or quest actions.
 INSTALL
 1. Exit WoW or return to the character selection screen.
 2. Extract the ZIP so the QuietHorizon folder sits directly inside:
-   World of Warcraft\_forever_\Interface\AddOns\
-3. Verify there is a QuietHorizon.toc directly inside that folder.
+   World of Warcraft\_forever_\Interface\AddOns\ (Forever) or
+   World of Warcraft\_retail_\Interface\AddOns\ (Retail)
+3. Verify QuietHorizon_Camelot.toc and QuietHorizon_Mainline.toc are
+   directly inside that folder. Each client loads its own one.
 4. Enable Quiet Horizon in the character selection AddOns list.
 5. Log in and click the eagle-eye minimap icon, or use /qh.
 
@@ -325,7 +327,7 @@ PROPS
 - Optional prop name plus Save selected prop stores a favorite with its
   placement and pose. Choose a favorite and Add favorite to add it again.
 - This is an ID/path loader and personal favorites library, not a catalog
-  of every model file in Forever. No asset extraction or modified files.
+  of every model file in the client. No asset extraction or modified files.
 
 SCENES
 - Enter a name and Save scene. This captures the eight slots, sources,
@@ -396,7 +398,7 @@ LIMITS AND RECOVERY
 
 LIVE CHECKLIST
 All Lua syntax and automated mock API/UI checks passed. There has not been
-a live Forever client test. Verify:
+a live test in each client. Verify:
 1. /qh stage loads your character, camera, textures and the fifteen tabs.
 2. Add target/pet/display/model-file/path sources; check refusal messages
    for inaccessible models. Duplicate, rename, hide, show, and transform.
@@ -531,7 +533,7 @@ when possible and reports camera failures in /qh status.
 
 TEST STATUS
 Lua syntax, XML well-formedness and offline mocked behavioral tests pass.
-Live WoW Forever testing is still required (camera appearance, gamepad,
+Live testing in Forever and Retail is still required (camera appearance, gamepad,
 protected frame alpha, actual keybindings, native graphics effects and FPS, interaction with third-party
 UI, and accessibility options). This is a first playable prototype, not
 a claim of verified in-game compatibility.
@@ -556,7 +558,7 @@ SUGGESTED IN-GAME CHECK
 [ ] Toggle enhanced graphics while out of combat, compare FPS and visuals.
 [ ] Click Default and confirm the original graphics settings return.
 
-[ ] Verify minimap icon is visible in Forever with no other addons.
+[ ] Verify minimap icon is visible in each client with no other addons.
 [ ] Verify left/right/middle clicks, tooltip and drag, then reload.
 [ ] Verify minimap icon remains accessible with minimap opacity reduced.
 [ ] Verify Enhanced graphics and Minimap button checkboxes both work.

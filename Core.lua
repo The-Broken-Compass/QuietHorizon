@@ -1,7 +1,9 @@
 local addon, Q = ...
 local G = _G
-Q.edition="Forever"
-Q.version="0.5.1-forever.1"
+-- The packager replaces @project-version@ with the release tag.
+Q.version=("@project-version@"):gsub("^v","")
+-- Each edition's TOC names it in ## X-Edition: Retail or Forever.
+Q.edition=(C_AddOns and C_AddOns.GetAddOnMetadata or GetAddOnMetadata)(addon,"X-Edition") or "Forever"
 local abs, min, max = math.abs, math.min, math.max
 local defaults = {
     enabled = true, camera = true, shoulder = 1.25, centerCombat = true,

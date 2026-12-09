@@ -1,0 +1,16 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    uses: The-Broken-Compass/.github/.github/workflows/addon-release.yml@main
+    with:
+      github-release: true
+    secrets:
+      CF_API_KEY: ${{ secrets.CF_API_KEY }}

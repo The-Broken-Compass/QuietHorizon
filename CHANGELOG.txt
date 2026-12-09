@@ -1,0 +1,83 @@
+0.5.1 - Collection QA checkpoint
+- Separate edition, optional exact-record navigation, shared editor,
+  draft-preserving stage return, Retail restricted-value guards, and
+  deferred HUD restoration. Live client verification still required.
+
+0.5.0 - Cinematic Workbench
+- Independent absolute-time camera, actor-slot, light, atmosphere and caption
+  sequencer; up to 128 keys, hard cuts, scrub, looping and clean playback.
+- Projected interactive X/Y/Z/R/S local viewport handles and continued
+  numeric/nudge fallbacks; continuous local actor framing and tracking.
+- Three positioned comic speech/thought/narration panels; four starter
+  composition templates and portable custom Template library.
+- Live Photo Studio: aspect masks, six guides, eight film tints, captions,
+  eight named bookmarks in addition to existing slots.
+- Opt-in smoother shoulder offset, travel HUD, high-contrast guides,
+  motion reduction, capture and view cycle keybindings.
+- Six-page in-game quick guide and active-tab list refresh / render throttling.
+- Existing 0.4.0 roleplay links, permission checks and companion releases
+  remain compatible; QH1 exports omit new private text fields.
+- Expanded mock UI, schema, timeline, projection, privacy, and bridge tests.
+  Live Forever client verification still required.
+
+0.4.0 - Roleplay Studio and Cinematic Tools
+- Optional two-way local links to Quill and eligible Campfire records;
+  searchable source lists, storyboard, authorable cards and cached TRP3 identity.
+- Permission-revalidated source navigation; portable sharing excludes
+  local associations, private source text, caption/card content and unit IDs.
+- Actor outliner, lock/group controls, drag/nudge transforms, undo/redo,
+  character framing, native visual-kit preview and optional actor effects.
+- Film tint, aspect masks, framing guides, local fog/weather and caption cards.
+- Full-scene director keys, cuts, scrub, camera roll and clean playback.
+- QH1 copy/paste packages for scenes, poses, props, camera, light and wardrobe.
+- Opt-in context-sensitive HUD/shoulder behavior, titles and reduced HUD motion.
+- Updated companion versions and expanded mock and bridge tests.
+- Native preview renderer and actual in-game UX still require live testing.
+
+0.3.0 - Expanded Actor Stage / Scene Editor
+- Eight tabbed tools for Actors, Cast, Poses, Props, Scenes, Lighting,
+  Backdrops and Director; up to eight independent local actors/props.
+- Cast naming, duplication, visibility, native item previews, equipment
+  slots, draw/sheathe and scene replay of outfit edits.
+- Searchable named animation library and 40 custom saved poses.
+- Display IDs, model file IDs, native M2 paths and 40 prop favorites.
+- 40 named multi-actor scenes; validates saved data and reports model
+  fallback or inaccessible targets rather than substituting a new target.
+- Native key-light direction, ambient, intensity and RGB controls.
+- Five original backdrop textures, black/green screen, custom texture
+  path and tint controls.
+- Up to 12 camera keyframes; time, pan, field of view, reordering,
+  smooth/linear interpolation, loop and clean fullscreen playback.
+- Optional Actor Stage keybinding plus existing minimap and Photo Studio
+  launchers; retained all HUD, camera, graphics and Photo Studio features.
+- Scene tutorial, live verification checklist, and expanded mock tests.
+- No live-world skeletal edits, actor movement or world freezing.
+- Native rendering/compatibility requires a live Forever client test.
+
+0.2.1 - Experimental local Actor Stage
+- Added a separate native ModelScene for up to four preview actors.
+- Add self, target, pet, or an accessible creature display ID.
+- Per-actor position, axis rotations, scale and transform reset.
+- Animation IDs, variation, playback speed, starting offset and local pause.
+- Independent preview camera and four native lighting presets.
+- Fullscreen stage capture, screenshot status, and safe model cleanup.
+- Added /qh stage and launchers in Photo Studio/minimap menu.
+- No live-world freezing, actor relocation, or skeletal manipulation.
+- All Lua and mocked tests pass; live-client rendering still needs testing.
+
+0.2.0 - Photo Studio
+- Added dedicated photography mode with a clean viewfinder.
+- Added portrait, landscape and detail starting compositions.
+- Added camera zoom, shoulder, orbit/pitch controls where available.
+- Added native emote shortcuts and three saved composition slots.
+- Added original vignette texture, tints, letterbox and composition grid.
+- Added timed, cancellable native screenshot capture with hidden controls.
+- Added combat/vehicle/death and mode-change exits and restoration.
+- Added Photo Studio menu entry, settings launcher and optional keybinding.
+- Kept minimap launcher, adaptive opacity and opt-in native graphics.
+- Live-client checks are still required.
+
+0.1.3 - Minimap launcher and graphics checkbox fix
+0.1.2 - Full action-bar fade, native graphics options
+0.1.1 - One-click view mode selector
+0.1.0 - Initial immersion prototype

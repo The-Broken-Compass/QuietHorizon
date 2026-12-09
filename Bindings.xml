@@ -1,0 +1,20 @@
+<Bindings xmlns="http://www.blizzard.com/wow/ui/">
+    <Binding name="QUIETHORIZON_TOGGLE" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Toggle()
+    </Binding>
+    <Binding name="QUIETHORIZON_REVEAL" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Reveal()
+    </Binding>
+    <Binding name="QUIETHORIZON_PHOTO" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Photo()
+    </Binding>
+    <Binding name="QUIETHORIZON_STAGE" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Stage()
+    </Binding>
+    <Binding name="QUIETHORIZON_CYCLE" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Cycle()
+    </Binding>
+    <Binding name="QUIETHORIZON_CAPTURE" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Capture()
+    </Binding>
+</Bindings>

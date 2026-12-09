@@ -1,0 +1,61 @@
+QUIET HORIZON 0.5.0 | LIVE ACCEPTANCE CHECKLIST
+Client: WoW Forever, Interface 16001. Record build, resolution, UI scale,
+other addons, steps, expected/actual behavior, and exact errors.
+
+INSTALL / REGRESSION
+[ ] Upgrade from 0.4.0 without removing SavedVariables. Open saved scenes.
+[ ] Minimap left/right/middle-click, dragging, visibility and position reset.
+[ ] Explore / Roleplay / Adventure / Default one-click switching.
+[ ] Default returns original frame opacity and camera CVar; no keybind changes.
+[ ] Combat, vehicle, death, zoning, reload and logout restoration.
+[ ] Camera addon conflict handling; native graphics option on/off.
+
+STUDIO UX
+[ ] Test 1920x1080 and smaller screen/UI scaling. All 15 tabs accessible.
+[ ] Quick guide pages, Close and Next, guide hidden during clean capture.
+[ ] Add Self, Target, Pet, compatible display and model file ID.
+[ ] Pose search, freeze, offset, wardrobe, props, cast group, lock, undo/redo.
+[ ] Edit handles X/Y/Z/R/S align near actor and move correctly at different
+    camera yaw, pitch, roll, FOV and zoom. Use panel control fallback if not.
+[ ] Locked/hidden actor or non-Edit tab has no active handles.
+[ ] Lens follow smooth/instant, height adjustment, stop, reduce motion.
+[ ] Lens starter templates, confirm replacement, saved custom template load.
+[ ] Three speech/thought/narration panels, position, width, hide, clear.
+[ ] Screenshots hide guide/handles, retain intended captions and masks.
+
+SEQUENCER
+[ ] Camera 0s to 4s, Actor 1 0s to 2s. Verify timings independently.
+[ ] Actor 2 moves at separate times; light hue and atmosphere transition.
+[ ] Caption/animation/visibility/visual kit discrete at key; hard cut.
+[ ] 0.1s rounding, duplicate time replaces; keys sort; 16 per track limit.
+[ ] Scrub forward and backward; go to time; correct pose and camera.
+[ ] Linear/smooth/loop; clean preview finishes or cancels; combat exits.
+[ ] Save/reload a sequence, import/export and test portable target fallback.
+[ ] 0.4.0 legacy Director keys still play and save. Never run both at once.
+
+WORLD PHOTO
+[ ] Four ratio masks plus letterbox; six guide layouts; film tint/vignette.
+[ ] Named bookmark save, load, switch slots, persist after reload.
+[ ] Caption show/edit/hide, no guides or panel in the captured image.
+[ ] Capture keybind, timer, cancel, native screenshot result and recovery.
+[ ] Smooth shoulder transition and Travel view on mount/swim/taxi.
+[ ] Default / combat recovery even with smoothing on, camera addon conflict.
+[ ] High-contrast guides; reduce motion.
+
+ROLEPLAY
+[ ] Quill and Campfire Horizon buttons open correct source's saved scenes.
+[ ] Link, save, load, open source, storyboard and cached TRP3 card.
+[ ] Campfire Public/Retelling/Anonymous permitted; private and confidential
+    excluded; revoke permission and revalidate; no anonymous real name.
+[ ] QH1 exports omit RP links, captions, comic text and unit identity.
+[ ] Companions remain usable without Horizon.
+
+Automated verification: syntax checks; graphics, modes, roleplay, smoke,
+stagedata and tracks test suites passed in mocked API environment.
+Live renderer and real-client checks are pending; do not mark them passed.
+
+0.5.1 ADDITIONAL CHECKS
+- Shared QH1 editor click/drag, selection, clipboard, caret, focus, scroll.
+- Source return preserves working draft for current session; no automatic story progress.
+- Combat and vehicle cleanup; temporary opacity restore failure recovers out of combat.
+- Missing/mismatched companions hidden or unavailable without errors.

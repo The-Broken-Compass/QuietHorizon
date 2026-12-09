@@ -1,0 +1,26 @@
+## Interface: 16001
+## Title: Quiet Horizon
+## Notes: A quieter world, an over-the-shoulder camera, and a HUD that returns when needed.
+## Author: Wayward Quill Projects
+## Version: @project-version@
+## OptionalDeps: totalRP3, StorytellersToolkit, CampfireTales
+## IconTexture: Interface\Icons\Ability_Hunter_EagleEye
+## SavedVariables: QuietHorizonDB
+## X-Edition: Forever
+
+Core.lua
+Editor.lua
+EditorUI.lua
+Graphics.lua
+ContextTitles.lua
+Panel.lua
+Minimap.lua
+Photo.lua
+StageData.lua
+Roleplay.lua
+StageExchange.lua
+StageFX.lua
+StageTools.lua
+StageGizmo.lua
+ActorStage.lua
+Bindings.xml

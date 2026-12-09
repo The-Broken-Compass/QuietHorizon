@@ -1,0 +1,17 @@
+package-as: QuietHorizon
+
+# README.txt and CHANGELOG.txt ship with the addon: players read them in the game folder.
+ignore:
+  - "*.zip"
+  - README.md
+  - CHANGELOG.md
+  - docs
+  - scripts
+  - .github
+  - .editorconfig
+  - .gitattributes
+  - .gitignore
+  - .luacheckrc
+  - .pkgmeta
+  - .vscode
+  - .idea

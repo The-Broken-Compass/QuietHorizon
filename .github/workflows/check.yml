@@ -1,0 +1,13 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    uses: The-Broken-Compass/.github/.github/workflows/addon-check.yml@main

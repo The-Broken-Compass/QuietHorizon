@@ -1,0 +1,13 @@
+ROLEPLAY CARD LIBRARY | LIVE ACCEPTANCE (not yet run)
+1. Back up WTF, upgrade a character with a previously published card. Verify the
+   original draft, local selections and onboarding preference remain; it is unpublished.
+2. Open /qh card, My cards. Check no overlap with window tools at several UI scales.
+   Create two identities, enter distinct names and rotate/zoom each. Switch and reload.
+3. Publish A, have a second player inspect it, then switch to B during a new transfer.
+   Verify no completed stale transfer, and B remains private until explicitly reviewed.
+4. Export A via Ctrl+C; paste on the same character and another character with Ctrl+V.
+   Check framing and name; no selected sheet, rumors, artwork or approvals transfer.
+5. Reject invalid input; duplicate a card; change the duplicate's local selections.
+   Check source card unchanged. Confirm deletion requires two clicks and one card remains.
+6. Blacklist a tester, switch identities, verify the block persists. Unblock and retest.
+7. Verify native model, actual clipboard, protected UI, minimized windows and live messaging.

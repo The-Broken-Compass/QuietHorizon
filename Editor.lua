@@ -126,3 +126,74 @@ function ST.editorWordRange(text,pos)
     end
     return offsets[first],offsets[last+1]
 end
+
+
+-- Shared editor accessibility. Local UI settings only; no text is changed.
+-- Tab visits editable, visible fields in the same form in creation order.
+local accessFields=setmetatable({}, {__mode="k"})
+local accessSerial=0
+local function accessStore()
+    local db=ST.db or (ST.DB and ST:DB())
+    if type(db)~="table" then return end
+    if type(db.editorAccess)~="table" then db.editorAccess={} end
+    return db.editorAccess
+end
+function ST.editorTextSize()
+    local s=accessStore(); local n=s and s.size
+    return (n==125 or n==150) and n or 100
+end
+local function applyEditorSize(e,record)
+    if not e.GetFont or not e.SetFont then return end
+    if not record.font then
+        local path,size,flags=e:GetFont()
+        if type(path)~="string" or type(size)~="number" or size<=0 then return end
+        record.font={path,size,flags or ""}
+    end
+    local f=record.font
+    local size=f[2]*ST.editorTextSize()/100
+    -- A single-line field cannot expand outside its existing row.
+    if not record.multi and e.GetHeight then
+        size=math.min(size,math.max(f[2],(e:GetHeight() or f[2])-8))
+    end
+    local _,current=e:GetFont()
+    if current==size then return end
+    local ok,result=pcall(e.SetFont,e,f[1],size,f[3])
+    if ok and result~=false and record.reflow then record.reflow(e) end
+end
+function ST.setEditorTextSize(n)
+    if n~=100 and n~=125 and n~=150 then return false end
+    local s=accessStore(); if not s then return false end
+    s.size=n
+    for e,record in pairs(accessFields) do applyEditorSize(e,record) end
+    return true
+end
+local function focusable(e)
+    return e.SetFocus and e.IsVisible and e:IsVisible() and e.IsEnabled and e:IsEnabled()
+end
+function ST.editorTab(e,back)
+    local record=accessFields[e];if not record or not focusable(e) then return false end
+    local nearest,edge,nearestOrder,edgeOrder
+    for other,r in pairs(accessFields) do
+        if other~=e and r.parent==record.parent and focusable(other) then
+            local order=r.order
+            if not edgeOrder or (back and order>edgeOrder) or (not back and order<edgeOrder) then edge,edgeOrder=other,order end
+            if ((back and order<record.order) or (not back and order>record.order)) and
+                (not nearestOrder or (back and order>nearestOrder) or (not back and order<nearestOrder)) then nearest,nearestOrder=other,order end
+        end
+    end
+    local target=nearest or edge
+    if not target then return false end
+    target:SetFocus();return true
+end
+function ST.attachEditorAccess(e,parent,multi,reflow)
+    accessSerial=accessSerial+1
+    local r={parent=parent,multi=multi,order=accessSerial,reflow=reflow}
+    accessFields[e]=r
+    -- Native EditBoxes own focus; do not install global keyboard handlers.
+    e:SetScript("OnTabPressed",function(self)
+        local backward=type(IsShiftKeyDown)=="function" and IsShiftKeyDown()==true
+        ST.editorTab(self,backward)
+    end)
+    if e.HookScript then e:HookScript("OnShow",function(self) applyEditorSize(self,r) end) end
+    applyEditorSize(e,r)
+end

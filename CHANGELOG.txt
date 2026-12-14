@@ -1,3 +1,150 @@
+0.5.40 - Connected Compass
+Shared local hub, title search, review shortcuts and private relationship journal.
+
+QUICK ACCESS 0.5.38: Compact icon default, Full, Single and Hidden bar layouts; sizing, opacity, lock, vertical orientation, combat auto-hide, minimap visibility toggle, optional individual bindings and H22 tutorial.
+
+INSPECTOR GUIDE 0.5.37: Dossier above Rumors, Notes last; added H21 beginner lesson and Inspect target shortcut. Updated card documentation. No card format or data changes.
+
+SLIM BARS 0.5.36: Minimized launchers now 224 x 36 with + and x, centered larger outlined native titles and unchanged expanded scale. Photo Studio retains Capture.
+
+PROFILE COMPANIONS 0.5.35: Optional profile references from MyRolePlay/MSP and TRP3, a public Profile tab, and cached RP status. Published portraits remain creator-controlled; personal notes stay private.
+Cache only: mouse over or open profiles in your chosen RP addon. No second profile broadcaster, no automatic requests.
+
+0.5.34 - Creator Portraits
+- Read-only inspected portrait with matching editor aspect ratio. Remove viewer rotation, zoom, tilt and mouse drag/wheel controls. Keep optional creator-selected artwork view and private notes. No protocol changes.
+
+0.5.33 - Centered Compact Bars
+- Uniform compact launcher dimensions and scale, centered title, equal Expand and Close controls. Photo Studio retains its separate Capture and Exit controls. Expanded window scale is preserved.
+
+0.5.32 - Bound Pages
+- Removed exact animation frame freezing from Roleplay Cards only. Legacy cards remain readable; formerly frozen publications require review and republication. Actor Stage freezing is unchanged.
+- Restored the leather cover, layered leaf edges, page grain, shaded binding and engraved bookmark colophon. Increased footer clearance while retaining current layout and data.
+
+0.5.31 - Inner Trim layout correction
+- Remove the duplicate stretched backdrop; use one fixed-width border. Increase header, navigation and footer clearance without changing profile data.
+- Freeze selected portrait frames directly, pause the model locally, and reapply after asynchronous model loading. Published frame values are retained; Replay clears the freeze.
+
+0.5.30 - Aligned book layouts and private Roleplay Card notes release
+New: Inspect > Notes saves private observations about the selected character, even without a published card. Fixed book trim and aligned gutters keep panels inside the artwork.
+[Retail]
+
+0.5.29 - Retail portrait axis correction
+- Map horizontal pan to native Y and vertical height to native Z in the card editor and inspector. Right-drag uses the same renderer.
+- Forever and Actor Stage unchanged; no saved-data or protocol changes. Native visual confirmation pending.
+[Both editions]
+
+0.5.28 - Forever native full-name card routing
+- Use complete first name and surname for directed addon whispers; preserve legacy blacklist entries.
+- Add transmit/receive/request counters, send result and last rejected-packet reason to /qh card diagnostics.
+- Retail identity convention unchanged.
+
+0.5.27 | Roleplay Card inspection recovery: native model preview while waiting; clear unpublished, timeout, cancellation and chunk progress states; bounded duplicate/out-of-order packets; verified addon messaging registration; closing viewer no longer cancels outgoing publication responses. Native multiplayer testing pending. Includes 0.5.26 Book Polish and Horde backgrounds.
+
+0.5.26 | Book Polish: three Horde capital backgrounds, stage portrait backgrounds, pitch, weapon draw and cast, shared book surfaces.
+
+0.5.25 | New portrait-format Warcraft-inspired artwork: eight high-detail environments and two standard-detail backdrops. Click Portrait style > Background to cycle. Existing theme IDs, framing, and poses are preserved; the art changes. Actor Stage artwork is unchanged. Both players should update for the two new theme IDs. Native texture loading and memory use require live testing.
+
+0.5.24 | Right-drag to move the portrait sideways or up and down. Portrait style adds Walk, Run and freeze at a chosen animation frame.
+0.5.23 | Portrait style and Request safety open above the card. Optional artwork and TRP3 identity have separate space. Portrait height correction is client-specific.
+
+QuietHorizon | 0.5.22
+
+0.5.22 | Window stacking hotfix
+- New: overlapping book windows now stack as complete windows. Click an exposed window or its title to bring it forward. Your drafts stay open.
+- Native top-level and compositing support; existing window positions and drafts unchanged.
+- Native overlap, clicks and model rendering still require live verification.
+
+0.5.21 | New: selected buttons stay readable and glow in your book. Drag the model up or down to frame it. Portrait style changes the background and animation.
+
+0.5.20 | Right-edge bookmarks and tutorial completion reminder
+- Move page navigation to the right edge. Preserve saved data and guide progress.
+- Finish now shows a short README reminder before closing.
+
+New: book-style card and studio, shorter guides and clearer controls. Full-body model recovery remains available. Drag the lower-right corner to resize.
+The book styling uses decorative page textures and short optional native fades; resizing is proportional. Full manuals remain external.
+
+0.5.19 | Interface and tutorial polish
+New: shorter tutorials and quieter buttons. Full-body card recovery and window dragging remain available.
+Full detailed lessons remain in START-HERE.txt and REFERENCE.txt.
+
+0.5.18 | Native model initialization hotfix
+- Show and retain the portrait model before assigning a unit; Full body reloads the unit and camera.
+- Explain portrait fallback and disable unusable rotation/zoom controls. Minimize tooltip shortened; dedicated title and compact-card drag handles.
+- Native retest required; publication and saved data unchanged.
+
+0.5.17 | QoL VI-D acceptance candidate
+- Shared editor text preference and form-local Tab / Shift-Tab.
+- Integration, performance and saved-data regression checks; live acceptance pending.
+
+0.5.16 | QoL VI-C newcomer polish
+Simpler private card setup, clear HUD recovery, larger tutorial text and a movable guide. Window sizing now remembers your preference even on smaller screens.
+Native layout and human acceptance pending.
+
+0.5.15 | QoL VI-B
+- Shared in-game guided tutorials, lesson search, replay, skip and update prompts.
+- Existing specialist tutorials remain available.
+
+0.5.14: QoL VI-A: Photo Studio composition history and group locks, optional
+card/inspect/film/undo/redo bindings, supported relative HUD layouts, additional
+Smart HUD reveals. Native camera and UI capabilities remain client-dependent.
+
+0.5.13: Advanced Roleplay Card (QoL V-B.2): tabbed inspection, optional portrait styles, manual local artwork, direct selection, diagnostics and guarded legacy unit menu.
+
+0.5.12 | Roleplay Card library
+- Per-character card library with active draft, new, switch, duplicate, confirmed deletion.
+- BCP1 portable identity and portrait design import/export; no publication or companion sources.
+- Legacy draft preserved; review again to publish. One active public card only.
+
+0.5.11 | Usability checkpoint
+Home > Create / edit Roleplay Card, Inspect target, Roleplay session, Photo Studio.
+Click Film / Light to cycle; Effects off disables overlays. Advanced reveals the
+old HUD, Appearance and Profiles pages; Photo Studio > Advanced reveals detailed
+controls and tools. First-use card prompt is optional; Request safety manages
+blocked characters. Full-body is the default for new cards. Learn H01 first.
+
+0.5.10 | QoL V-A: Scene Director
+- Optional group atmosphere suggestions; local consent, preview, expiry and restoration.
+- Beginner lesson and native acceptance checklist.
+
+0.5.9 | QoL IV: dedicated Roleplay sessions
+- Reversible manual or optional TRP3 IC/OOC presentation; base profile preserved.
+- Readable character frames, local film, optional map concealment and shoulder framing.
+- Companion/card shortcuts, safety restoration, keybinding and H14 tutorial.
+
+0.5.8 | Roleplay Card preview
+- Optional public card integration; see ROLEPLAY-CARD.txt and QA-RoleplayCard.txt.
+
+0.5.7 | QoL III: named HUD/camera profiles and pose recipes, QHP1 transfers, favorites and recent native emotes, undo/redo of loads, fine slider steps.
+
+0.5.7 | QoL II: eight scene/portrait recipes, one-step recipe undo,
+neutral preview, independent visual resets, three new guides and optional
+1/3/5-shot sequences with failure/cancel/safety handling.
+
+0.5.5
+Opt-in Smart HUD, target/party/aura opacity, 10-second capture timer, emergency restore keybind.
+Live WoW testing remains required.
+
+0.5.4 - Native actions, corrective overlays and vertical framing
+- Add 24 searchable film treatments and seven light correction presets.
+- Independent dimming and light lift in gameplay and Photo Studio.
+- Search native emotes/actions, quick sit/kneel/stand; no protected automation.
+- Native dynamic-pitch framing with restoration and composition memory.
+- Close popups before minimizing or screenshot capture.
+- Live client verification pending.
+
+0.5.3 - Compact windows and gameplay appearance
+- Minimize/expand settings and Photo Studio without ending photo mode.
+- Remember separate window scales; +/- and bottom-right drag resize.
+- Add main-menu Appearance page with gameplay tint, vignette and letterbox.
+- Add independent native player-frame alpha and relative size control.
+- Preserve combat/reveal safety, external scale ownership and previous saves.
+- Native client testing pending; see QA-0.5.3.txt.
+
+0.5.2 - Native minimap visibility
+- Hide the native map and cluster during Photo Studio to suppress independently rendered arrows and quest areas.
+- Add 0% minimap opacity and map hide/show commands; restore owned visibility on reveal, Default and combat when permitted.
+- Preserve existing preset values and quest tracking. Live client verification required.
+
 0.5.1 - Collection QA checkpoint
 - Separate edition, optional exact-record navigation, shared editor,
   draft-preserving stage return, Retail restricted-value guards, and
@@ -81,3 +228,28 @@
 0.1.2 - Full action-bar fade, native graphics options
 0.1.1 - One-click view mode selector
 0.1.0 - Initial immersion prototype
+
+0.5.5: beginner-first lessons, indexed reference, three-persona tutorial audit.
+
+0.5.26 | Book Polish
+New: Pitch up/down tilts the card model. Try Draw Weapon or Cast in Portrait style. Three Horde city backdrops and all portrait scenes are also in Actor Stage. Pitch tilts the model, not the live camera. Full body resets tilt. Draw Weapon uses a model-only back/hip sequence; actual weapon visibility and cast visuals depend on the model. Actor Stage > Backdrops > Portrait backgrounds cycles the same scenes; wide framing crops them. Orgrimmar is HD; Undercity and Silvermoon are standard-detail concept crops. Existing stage backgrounds remain available.
+
+Character Exchange (0.5.39)
+Type /qh exchange. Export card, dossier or bundle; choose what to include. To import, click Clear transfer, paste the full string, check its byte count, then Preview import and Import local copies. Select all lets you copy or replace text.
+Imports are private drafts and new records. Review and publish separately. Link a dossier to a verified target only if you choose. Private notes and external profiles are never included.
+BCP1 remains supported; BCP2 card + optional linked records, BCD1 authored local dossier, BCC1 bundle with optional dossier and extra entries.
+
+0.5.41 | Four-phase workshop preview
+
+H25. Save portrait looks and cinematic cuts
+WHY: Reuse card styling and photo compositions without changing your identity.
+DO: Type /bccinema. Name and save a portrait or location. List and apply a portrait by number. In Photo Studio Advanced save two composition bookmarks; reopen /bccinema, enter their numbers and Play photo cuts.
+CHECK: Cuts are three seconds apart, not free camera paths. Exit Photo restores managed camera settings. Applying a portrait unpublishes the draft; review and publish again.
+
+H26. Keep a private encounter history
+WHY: Remember meetings and link existing adventure or tale references.
+DO: Type /bcchronicle. Target a player, enter a title and notes. Optionally List sources and enter a source number before Save encounter. List or search titles; type target to filter the list.
+CHECK: History is private and local, keyed by character GUID. Deleted or restricted sources appear unavailable. No chat is harvested.
+
+0.5.42 | Character Exchange recovery
+Clear transfer resets the clipboard field and preview without touching records. Select all and byte count help retry. Clipboard BOM and CRLF accepted after validation.

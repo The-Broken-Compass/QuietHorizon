@@ -1,0 +1,2 @@
+QoL VI-D native acceptance (pending)
+Guide Editor button or /qh text 125, 150, 100: check actual fonts, short fields fit, multiline wrapping, scroll and caret. Tab / Shift-Tab between editable fields in same form; hidden and disabled fields skipped. Escape clears focus; no saving, publishing or sending by focus alone. Check persistence after reload. Use original window scaling for labels. Repeat at 1280x720 and 1920x1080 and high UI scale; log failures and do not certify until real client testing.

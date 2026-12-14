@@ -17,4 +17,37 @@
     <Binding name="QUIETHORIZON_CAPTURE" header="QUIETHORIZON" category="ADDONS">
         QuietHorizon_Capture()
     </Binding>
+    <Binding name="QUIETHORIZON_DEFAULT" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Default()
+    </Binding>
+    <Binding name="QUIETHORIZON_RP" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_RoleplayMode()
+    </Binding>
+    <Binding name="QUIETHORIZON_CARD" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_CARD()
+    </Binding>
+    <Binding name="QUIETHORIZON_INSPECT" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_INSPECT()
+    </Binding>
+    <Binding name="QUIETHORIZON_FILM" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_FILM()
+    </Binding>
+    <Binding name="QUIETHORIZON_UNDO" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_UNDO()
+    </Binding>
+    <Binding name="QUIETHORIZON_REDO" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_REDO()
+    </Binding>
+    <Binding name="QUIETHORIZON_EXPLORE" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Explore()
+    </Binding>
+    <Binding name="QUIETHORIZON_ROLEPLAY" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Roleplay()
+    </Binding>
+    <Binding name="QUIETHORIZON_ADVENTURE" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Adventure()
+    </Binding>
+    <Binding name="QUIETHORIZON_BAR" header="QUIETHORIZON" category="ADDONS">
+        QuietHorizon_Bar()
+    </Binding>
 </Bindings>

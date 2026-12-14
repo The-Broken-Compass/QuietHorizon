@@ -1,0 +1,13 @@
+Quiet Horizon 0.5.2 | native minimap hotfix acceptance
+Test independently in Forever and Retail, with a tracked quest whose area is visible on the minimap.
+[ ] Enter Photo Studio (/qh photo). No native player arrow, quest blob or blips should remain.
+[ ] Capture a screenshot. No residual minimap graphics should be present.
+[ ] Exit Photo Studio. Original minimap visibility returns.
+[ ] Select Explore, then /qh map hide. The entire minimap should disappear, including its add-on launchers.
+[ ] /qh reveal restores the full HUD for 12 seconds; after that the map hides again.
+[ ] /qh map show restores the visible minimap while immersion remains enabled.
+[ ] Default restores the original UI. Entering combat also reveals the map when permitted.
+[ ] Verify that a map hidden by another UI before entering Photo Studio is not force-shown afterward.
+[ ] Confirm quest tracking and world map remain unchanged. Repeat after zone change and reload.
+Offline: seven Horizon mock test files per edition, including native visibility checks in modes.lua; syntax checks passed.
+Limitations: native engine rendering and other minimap replacements need live confirmation. Other independent world-space markers are not covered.

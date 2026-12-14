@@ -7,7 +7,7 @@ local function label(p,text,x,y,w,font)
     return f
 end
 local function btn(p,text,x,y,w,fn)
-    local b=CreateFrame("Button",nil,p,"UIPanelButtonTemplate")
+    local b=(Q.newButton and Q.newButton(p) or CreateFrame("Button",nil,p,"UIPanelButtonTemplate"))
     b:SetPoint("TOPLEFT",p,"TOPLEFT",x,y);b:SetSize(w,24);b:SetText(text);b:SetScript("OnClick",fn)
     return b
 end
@@ -273,11 +273,18 @@ function Q:BuildStageTools(window,actorPage,B)
     label(backs,"Choose a flat studio background or an original illustrated environment. Green screen is useful for external compositing.",8,-24,329)
     backs.buttons={}
     for i,v in ipairs(D.backdrops) do
+        if not v[6] then
         local n=v[1]
-        backs.buttons[n]=btn(backs,n,8+((i-1)%2)*173,-87-math.floor((i-1)/2)*34,156,function()
+        backs.buttons[n]=btn(backs,n,8+((i-1)%2)*173,-65-math.floor((i-1)/2)*34,156,function()
             local data=D.backdrop(B.getBackdrop());data.name=n;B.setBackdrop(data);T:Refresh()
         end)
+        end
     end
+    backs.portrait=btn(backs,"Portrait backgrounds >",8,-202,329,function()
+        local data=D.backdrop(B.getBackdrop());local n=0
+        for i,v in ipairs(D.portraitBackdrops) do if v[1]==data.name then n=i;break end end
+        data.name=D.portraitBackdrops[n%#D.portraitBackdrops+1][1];B.setBackdrop(data);T:Refresh()
+    end)
     header(backs,"CUSTOM CLIENT TEXTURE",-238)
     label(backs,"Interface\\... texture path (already available to the client)",8,-262,329)
     backs.path=edit(backs,"",8,-294,329,240)
@@ -425,11 +432,11 @@ function Q:BuildStageTools(window,actorPage,B)
     btn(cards,"Use actor name",8,-142,157,function()
         local a=B.current();if a then cards.title:SetText(a.name) end
     end)
-    btn(cards,"Use TRP3 name",181,-142,156,function()
+    btn(cards,"Use RP profile name",181,-142,156,function()
         local i=B.getRPIdentity()
-        if not i then B.status("No cached TRP3 identity for this actor.");return end
+        if not i then B.status("No cached RP identity for this actor.");return end
         cards.title:SetText(i.name);cards.subtitle:SetText(i.title~="" and i.title or i.role)
-        B.status("Review identity, then Apply card. No TRP3 profile is modified.")
+        B.status("Review identity, then Apply card. No external profile is modified.")
     end)
     local cardStyle="Title"
     cards.style=btn(cards,"Title",8,-176,105,function()
@@ -706,12 +713,16 @@ function Q:BuildStageTools(window,actorPage,B)
 
     -- Compact, optional in-client tutorial. Never appears in a clean capture.
     local tips={
-        {"1 / Start a composition","Actors: add Self, Target, Pet or a known display ID.\n\nEdit: select a cast member, then use the viewport X/Y/Z/R/S handles or the precise nudge controls. Lock actors to protect their positions."},
-        {"2 / Pose and dress","Poses: search animation names and apply one. Actors: adjust speed and offset, then Freeze actor. Cast: preview compatible equipment. Props: add a known model ID or M2 path."},
-        {"3 / Light and frame","Backdrops and Lighting set the stage. Effects adds local atmosphere. Cards sets aspect ratio, film treatment and titles. Lens follows a selected actor, offers quick templates, and adds independent comic panels."},
-        {"4 / Direct a scene","Director records quick camera or whole-scene keyframes. Tracks records camera, actor, light, atmosphere and caption values independently at absolute times. A first key holds until the next; use a hard cut if needed."},
-        {"5 / Tell a story","Story: link a local Quill or permitted Campfire record, then save in Scenes. Arrange scenes in the storyboard. Cards can use cached TRP3 identities. Share creates manual portable presets without those local identity fields."},
-        {"6 / Capture and recover","Capture clean stage hides editing controls and guides. Clean playback previews a timeline. Screenshots go to the normal WoW Screenshots folder. Escape closes the stage; save before closing. Default restores the normal HUD."},
+        {"1 / What is Actor Stage?","A private local model preview, not the live world. Self is your preview model. Actors: add Self, Target, Pet or a creature display ID (a model identifier). Try duplicating Self in Cast. Nothing changes your actual character."},
+        {"2 / Place your cast","Select a numbered slot. X/Y/Z move depth, sideways and height; R rotates, S scales. Edit handles or numeric nudges position models. Lock protects placement. Move the duplicate sideways to check."},
+        {"3 / Pose and dress","Poses: search an animation and apply it. Actors: adjust speed and starting offset, then Freeze actor. Play all resumes. Cast previews gear without changing actual equipment. Props uses known model IDs or paths."},
+        {"4 / Light and background","Backdrops chooses a local image. Lighting adjusts model light and color. Effects adds local atmosphere. These are not world weather or shaders. Try a neutral light and a dark backdrop."},
+        {"5 / Frame and save","Director adjusts orbit, distance and Aim height. Lens follows an actor or uses a template. Cards and Lens add titles, speech and guides. Scenes: name and Save scene. Save before leaving the stage."},
+        {"6 / Animate a camera","Director keys store camera views; travel time is from the previous key. Record two camera views, then Play. Clean preview hides controls. Stop before editing. This is not video recording."},
+        {"7 / Independent tracks","Tracks uses absolute times. Record Camera at 0 and 4 seconds, Actor 1 at 0 and 2. Play tracks: actor reaches its destination first. A hard cut holds the earlier value until the destination time."},
+        {"8 / Link a story","Story: link a saved Quill or permitted Campfire record, then save in Scenes. Storyboard orders visual beats. Cards can use cached TRP3 identity. Companions are optional; private tales are excluded."},
+        {"9 / Share or keep local","Share copies portable QH1 packages; paste and review before importing, then apply explicitly. Scene/template exports omit local links and identity cards. Keep local saved data secure."},
+        {"10 / Capture and recover","Capture clean stage hides controls and guides. Screenshots go to WoW Screenshots. Escape closes stage; save first. /qh default restores normal HUD when safe. If a model fails, try Self. Photo Studio is separate."},
     }
     local help=CreateFrame("Frame",nil,window,"BackdropTemplate")
     help:SetSize(550,305);help:SetPoint("CENTER",window,"CENTER",-140,35);help:SetFrameLevel(window:GetFrameLevel()+20)
@@ -756,6 +767,7 @@ function Q:BuildStageTools(window,actorPage,B)
         lights.toggle:SetText(B.getLight().enabled and "Disable light" or "Enable light")
         local bg=B.getBackdrop()
         for name,b in pairs(backs.buttons) do if name==bg.name then b:LockHighlight() else b:UnlockHighlight() end end
+        local portraitName;for _,v in ipairs(D.portraitBackdrops) do if v[1]==bg.name then portraitName=v[1];break end end;backs.portrait:SetText(portraitName and ("Portrait: "..portraitName.." >") or "Portrait backgrounds >")
         if backs.lastPath~=bg.path then backs.path:SetText(bg.path);backs.lastPath=bg.path end
         local smooth,loop,playing=B.getPlayback()
         director.ease:SetText(smooth and "Smooth" or "Linear");director.loop:SetText(loop and "Loop: on" or "Loop: off")

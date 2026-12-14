@@ -3,24 +3,39 @@
 ## Notes: A quieter world, an over-the-shoulder camera, and a HUD that returns when needed.
 ## Author: Wayward Quill Projects
 ## Version: @project-version@
-## OptionalDeps: totalRP3, StorytellersToolkit, CampfireTales
+## OptionalDeps: MyRolePlay, LibMSP, totalRP3, StorytellersToolkit, CampfireTales
 ## IconTexture: Interface\Icons\Ability_Hunter_EagleEye
 ## SavedVariables: QuietHorizonDB
 ## X-Edition: Forever
 
 Core.lua
+ProfileReader.lua
 Editor.lua
 EditorUI.lua
 Graphics.lua
 ContextTitles.lua
+PhotoOptions.lua
+Personalization.lua
 Panel.lua
 Minimap.lua
 Photo.lua
 StageData.lua
 Roleplay.lua
+RoleplayMode.lua
 StageExchange.lua
 StageFX.lua
 StageTools.lua
 StageGizmo.lua
 ActorStage.lua
+CardData.lua
+CharacterExchange.lua
+CardNetwork.lua
+CardUI.lua
+SceneDirector.lua
 Bindings.xml
+TutorialData.lua
+Tutorial.lua
+ConnectedCompass.lua
+PhaseUI.lua
+Horizons.lua
+Chronicle.lua

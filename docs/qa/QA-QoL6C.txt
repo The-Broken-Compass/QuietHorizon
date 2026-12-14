@@ -1,0 +1,9 @@
+QoL VI-C live acceptance (pending; repeat both editions)
+Use a newcomer with no README or verbal coaching. Record actual errors, hesitation, time, clicks, resolution, UI scale, role and build.
+1. Start guide after install/upgrade; read the complete first lesson. Text cycles 100/125/150%; scroll to the last sentence at each size. Move right/left, open the exercise, close/resume. Reopen after reload; check text setting and lesson are preserved.
+2. Test 1280x720, 1920x1080 and large UI scale, including the longest headings and release introduction. Confirm no clipping or unreachable controls. Test keyboard text entry and Escape without losing draft.
+3. Campfire: header Help / tutorials opens directly, retain unsaved entry text. Complete C01/C02 privately; save, find and reopen.
+4. Quill: Tutorials in Player and GM headers. Save a practice note, find optional sheets. Make an unsaved note and use guide shortcut to sheets/adventures: must refuse and explain. Discard only on explicit choice.
+5. Horizon: start H01, create card using only name, review, leave unpublished, reopen draft; publish only with consent. Optional details contains TRP3 identity. Confirm default HUD recovery, film cycle, small screen then large screen retains requested scale.
+6. Repeat skip/replay, update prompt, no-companion, all-companion and combat/capture tests from QA-Guided-Help.txt.
+No human or native rendering results yet. Remaining: comprehensive specialist layouts, general text scaling and keyboard focus order, exact contrast on native textures, real learner comprehension and live integration.

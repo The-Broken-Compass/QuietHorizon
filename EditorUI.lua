@@ -9,6 +9,7 @@ local function box(parent,x,y,w,h,max,multi)
     if e.SetHighlightColor then e:SetHighlightColor(.24,.48,.76,.72) end
     e:SetScript("OnEscapePressed",function(self) self:ClearFocus() end)
     if not multi then e:SetScript("OnEnterPressed",function(self) self:ClearFocus() end) end
+    if ST.attachEditorAccess then ST.attachEditorAccess(e,parent,multi) end
     return e
 end
 local function panel(parent,x,y,w,h)
@@ -200,7 +201,7 @@ local function scrollBox(parent,x,y,w,h,max,readOnly,clickNavigation)
         if surface and not readOnly then surface:Show() end
         updateHitRect()
     end)
-    e:SetScript("OnTextChanged",function(self)
+    local function refreshEditorMetrics(self)
         cancelDrag()
         selectionAnchor=nil selectionEnd=nil lastClick=nil
         layout=nil
@@ -220,7 +221,8 @@ local function scrollBox(parent,x,y,w,h,max,readOnly,clickNavigation)
         end
         self:SetHeight(math.max(h-14,estimated))
         updateHitRect()
-    end)
+    end
+    e:SetScript("OnTextChanged",refreshEditorMetrics)
     e:SetScript("OnCursorChanged",function(self,xPos,yPos,_,cursorHeight)
         if not ST.safe(xPos) or not ST.safe(yPos) or not ST.safe(cursorHeight)
             or type(xPos)~="number" or type(yPos)~="number" or type(cursorHeight)~="number" then return end
@@ -399,6 +401,7 @@ local function scrollBox(parent,x,y,w,h,max,readOnly,clickNavigation)
     s:HookScript("OnSizeChanged",updateHitRect)
     e:SetEditorReadOnly(readOnly)
     updateHitRect()
+    if ST.attachEditorAccess then ST.attachEditorAccess(e,parent,true,refreshEditorMetrics) end
     return e,s
 end
 ST.box=box

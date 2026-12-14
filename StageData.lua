@@ -37,7 +37,7 @@ D.animations={
     {"Cheer",68},{"Dance",69},{"Laugh",70},{"Sleep",71},{"Sit",72},
     {"Rude",73},{"Roar",74},{"Kneel",75},{"Kiss",76},{"Cry",77},
     {"Chicken",78},{"Beg",79},{"Applaud",80},{"Shout",81},{"Flex",82},
-    {"Shy",83},{"Point",84},{"Mounted",91},{"Kick",95},
+    {"Shy",83},{"Point",84},{"Draw weapon (back)",89},{"Draw weapon (hip)",90},{"Mounted",91},{"Kick",95},
     {"Seated on ground",97},{"Asleep",100},{"Sit in low chair",102},
     {"Sit in chair",103},{"Sit in high chair",104},{"Hold bow",109},
     {"Salute",113},{"Kneel loop",115},{"Stealth walk",119},{"Stealth stance",120},
@@ -54,6 +54,23 @@ D.backdrops={
     {"Green screen",nil,0,1,0},
     {"Custom",nil,.045,.06,.075},
 }
+
+D.portraitBackdrops={
+    {"Neutral Studio","Studio",.045,.06,.075,"Portrait",308,462,512},
+    {"Twilight Forest","Forest",.045,.06,.075,"Portrait",683,1024,1024},
+    {"Cathedral Hall","Hall",.045,.06,.075,"Portrait",683,1024,1024},
+    {"Moonlit Glade","Twilight",.045,.06,.075,"Portrait",683,1024,1024},
+    {"Arcane Study","Stars",.045,.06,.075,"Portrait",683,1024,1024},
+    {"Warm Tavern","Ember",.045,.06,.075,"Portrait",683,1024,1024},
+    {"Storm Coast","Mist",.045,.06,.075,"Portrait",308,462,512},
+    {"Moonlit Harbor","Midnight",.045,.06,.075,"Portrait",683,1024,1024},
+    {"Campfire Clearing","Campfire",.045,.06,.075,"Portrait",683,1024,1024},
+    {"Lantern Wharf","Wharf",.045,.06,.075,"Portrait",683,1024,1024},
+    {"Orgrimmar","Orgrimmar",.045,.06,.075,"Portrait",683,1024,1024},
+    {"Undercity","Undercity",.045,.06,.075,"Portrait",308,462,512},
+    {"Silvermoon","Silvermoon",.045,.06,.075,"Portrait",308,462,512},
+}
+for _,v in ipairs(D.portraitBackdrops) do D.backdrops[#D.backdrops+1]=v end
 local poseFields={anim={0,0,3000},variation={0,0,100},speed={1,.1,2},offset={0,0,15}}
 local transformFields={x={0,-6,6},depth={0,-6,6},z={0,-3,5},scale={1,.25,2.5},yaw={0,-180,180},pitch={0,-90,90},roll={0,-180,180}}
 local cameraFields={yaw={0,-180,180},pitch={5,-45,45},dist={7,2,20},height={1.15,-1,5},fov={42,20,80},panX={0,-5,5},panY={0,-5,5},roll={0,-45,45}}

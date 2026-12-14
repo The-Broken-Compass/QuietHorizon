@@ -1,0 +1,19 @@
+QOL II LIVE ACCEPTANCE | repeat in Forever and Retail
+Before testing: backup WTF; log in outside combat; /qh default.
+1. /qh photo > Photo tools. Search each of eight recipes. Verify the lens,
+   guide and treatment; check narrow and wide UI scales, and compact/expand.
+2. Undo recipe. Verify previous lens/visual settings within client limits.
+   Verify caption and gameplay overlays unaffected. Try with external camera addon.
+3. Compare effects on/neutral with tint, lift, dim and vignette; no change to
+   saved values. Take one screenshot while neutral: saved look should be used.
+4. Reset color & light, reset guides / masks independently. Cycle all nine
+   guides; test different aspect masks and screen sizes. Capture hides guides.
+5. Shots 3 / Gap 3s / Timer 3s; capture. Verify three separate files, controls
+   hidden in output but visible in between. Repeat with 5 / 5s and minimized.
+6. Cancel from full and compact controls between shots; verify no future files.
+   Test Exit, Escape, combat, vehicle or death interruption. Already captured
+   images remain. If native capture fails or times out, verify no extra shots.
+7. Reload after normal exit: settings persist, no pending capture. Set Shots 1.
+8. Check /qh default, companion links, Smart HUD, Actor Stage and photo slots.
+Native screenshots, timing, guide appearance and protected camera behavior
+require live acceptance; automated mocks cannot establish these outcomes.

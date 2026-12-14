@@ -87,7 +87,7 @@ local function label(parent,text,font,x,y)
     return f
 end
 local function button(parent,text,x,y,w,h,fn)
-    local b=CreateFrame("Button",nil,parent,"UIPanelButtonTemplate")
+    local b=(Q.newButton and Q.newButton(parent) or CreateFrame("Button",nil,parent,"UIPanelButtonTemplate"))
     b:SetSize(w,h);b:SetPoint("TOPLEFT",parent,"TOPLEFT",x,y);b:SetText(text);b:SetScript("OnClick",fn)
     return b
 end
@@ -122,11 +122,16 @@ local function renderBackdrop()
     for _,item in ipairs(D.backdrops) do
         if item[1]==background.name then
             view:SetBackdropColor(item[3],item[4],item[5],1)
-            local path=item[2] and ("Interface\\AddOns\\QuietHorizon\\Media\\Stage-"..item[2]..".tga")
+            local path=item[2] and ("Interface\\AddOns\\QuietHorizon\\Media\\"..(item[6] or "Stage").."-"..item[2]..".tga")
             if item[1]=="Custom" and background.path~="" then path=background.path end
             if path then
                 local ok=call(backgroundTexture,"SetTexture",path)
-                if ok then backgroundTexture:SetVertexColor(background.r,background.g,background.b,1);backgroundTexture:Show()
+                if ok then
+                    if item[6]=="Portrait" and backgroundTexture.SetTexCoord then
+                        local tw,th,side=item[7],item[8],item[9];local w,h=view:GetWidth(),view:GetHeight()
+                        if w>0 and h>0 then local ratio=w/h;local cw,ch=tw,th;if tw/th>ratio then cw=th*ratio else ch=tw/ratio end;local x,y=(tw-cw)/2,(th-ch)/2;backgroundTexture:SetTexCoord(x/side,(x+cw)/side,y/side,(y+ch)/side) end
+                    elseif backgroundTexture.SetTexCoord then backgroundTexture:SetTexCoord(0,1,0,1) end
+                    backgroundTexture:SetVertexColor(background.r,background.g,background.b,1);backgroundTexture:Show()
                 else backgroundTexture:Hide();status("Backdrop texture not available.") end
             else backgroundTexture:Hide() end
             break
@@ -619,7 +624,7 @@ local function build()
     call(scene,"SetDrawLayer","ARTWORK")
     call(scene,"SetAllowOverlappedModels",true)
     fx=Q:BuildStageFX(view,scene)
-    view:SetScript("OnSizeChanged",function() if fx then fx:Refresh(nil,nil,nil) end end)
+    view:SetScript("OnSizeChanged",function() if fx then fx:Refresh(nil,nil,nil) end;if backgroundTexture then renderBackdrop() end end)
     controls=CreateFrame("Frame",nil,window)
     controls:SetSize(350,650);controls:SetPoint("TOPRIGHT",window,"TOPRIGHT",-12,-88)
     controls.slots={};controls.sliders={}
@@ -896,7 +901,9 @@ end
 function Q:CaptureStage() if window and window:IsShown() then capture() end end
 function Q:StageActive() return window and window:IsShown() or false end
 function Q:ToggleActorStage()
+    if Q.CloseRoleplayControls then Q:CloseRoleplayControls() end
     if window and window:IsShown() then self:CloseActorStage();return end
+    if Q.StopSceneAtmosphere then Q:StopSceneAtmosphere() end
     if not self:DB() then return end
     if combat() then self:Print("Actor Stage is available outside combat.");return end
     if self.PhotoActive and self:PhotoActive() then self:ExitPhoto() end

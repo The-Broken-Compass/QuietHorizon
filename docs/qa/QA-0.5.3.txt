@@ -1,0 +1,23 @@
+QUIET HORIZON 0.5.3 | Live acceptance (run separately per edition)
+[ ] /qh opens settings. Use + and - and bottom-right grip; verify uniform scaling and no clipping.
+[ ] Switch to Appearance, minimize, drag the compact bar, expand: same page and settings.
+[ ] Close/reload and confirm settings and studio sizes persist independently.
+[ ] Enter /qh photo, change camera and composition, minimize; native HUD and minimap remain concealed.
+[ ] Drag compact photo bar, expand; existing composition is unchanged.
+[ ] Capture from compact bar; neither controls nor native minimap/quest markings appear in shot.
+[ ] After screenshot, compact bar reappears. Exit/Escape/combat restores native UI.
+[ ] Appearance: enable gameplay overlays; cycle tints, change tint strength, vignette, letterbox.
+[ ] Verify gameplay effects do not obscure ordinary UI input or change photo preferences.
+[ ] Enter and exit Photo Studio; gameplay effects resume unchanged.
+[ ] Default, combat, temporary HUD reveal, death, vehicle, Edit Mode: effects suspend.
+[ ] Hide native player frame; minimize settings or Preview HUD. Player frame becomes transparent.
+[ ] Set player-frame size 75%; confirm relative size and no changes to target/party frames.
+[ ] Combat restores player-frame visibility; protected geometry is not modified during lockdown.
+[ ] Reveal and Default restore original scale when safe. No unexpected forced show of previously hidden frames.
+[ ] Confirm pre-existing external scale is preserved; changed scale by another UI is not overwritten.
+[ ] Retest actor stage, editor, minimap, companion navigation and photo bookmark restoration.
+Notes: visual hiding does not disable native click targets. Scale may remain reduced during combat;
+restoration is deferred until safe. Third-party unit frames are not managed. Native rendering, mouse
+handling and client-specific protected-frame behavior require real-client verification.
+
+Offline checks: all seven Horizon test files passed on this edition (including new compact, scale, gameplay cosmetic and player-frame cases); Lua syntax checked with texluac.

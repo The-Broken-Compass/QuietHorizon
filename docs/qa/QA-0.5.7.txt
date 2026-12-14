@@ -1,0 +1,9 @@
+QoL III native acceptance (pending)
+1. Install over 0.5.6 with a backup of WTF. Confirm old presets, bookmarks and stage scenes survive.
+2. Settings > Profiles: save, load, undo/redo, choose, export and import as new. Test duplicate names, invalid strings, 30-entry limit, delete confirmation and reload persistence.
+3. Default stays disabled after loading a profile. Reveal and combat restoration remain authoritative; loading in combat is refused. Check external camera addons.
+4. Photo Studio > Photo tools: save a named pose, load without a new emote, inspect suggested action. Verify private caption is not in exported data. Compare undo/redo and fine slider steps.
+5. Favorite film in Appearance, check Photo Studio and vice versa. Favorite emote and recent ordering; remove favorite by clicking again. Check actual client emotes only after player clicks.
+6. Open dialogs and then minimize, capture, exit photo, change page or enter combat. Dialog should close or become inaccessible; no unrequested screenshots/emotes.
+7. Read H12 without coaching. Ask learner what the difference is between a photo, a recipe and a profile; what import does; what is shared; how to recover the HUD. Record observed problems, not just pass/fail.
+8. Retest Quill/Campfire companion navigation, private rumor rules and all prior QA steps. Both editions require actual client testing.

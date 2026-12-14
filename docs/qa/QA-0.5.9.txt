@@ -1,0 +1,13 @@
+QUIET HORIZON 0.5.9 | LIVE ACCEPTANCE (not yet executed)
+Run in each native client separately with saved-variable backup.
+1. Set distinctive base tracker/chat/target/player/party/auras settings. Start manual session. Close controls. Confirm readable managed frames, normal player scale, reduced tracker/action bars. End and confirm exact base preferences.
+2. Toggle map concealment while tracking a shaded quest; verify native arrows/shading hidden and /qh reveal restores map for 12 seconds. Default cancels session.
+3. Set a gameplay film but disable gameplay effects. Enable session film; verify it appears only in roleplay, disappears during reveal/combat and returns when safe.
+4. Check mounted travel, swimming, vehicle, death, game menu, loot, quest/dialogue and Edit Mode. HUD should yield to safety; camera remains native-limited. Test with external frame/camera addon and protected geometry.
+5. Start auto with no TRP3. Confirm base; install/enable matching TRP3, try IC, OOC, profile switch, unavailable status. Expect no status writes or unsolicited messages. Auto resets on /reload.
+6. While IC in auto, enter combat or a studio; change local status if possible. Confirm poll does not interfere and safe return honors new state. Select Default, then IC; auto must not resume.
+7. Verify Settings, minimap right-click, /qh rp and optional keybinding open controls. Check fit on low-resolution/UI-scale configurations and Esc.
+8. Open Quill/Campfire with and without companions; verify existing open windows are not toggled shut and unsaved drafts remain. Use card and inspect on a published target. Roleplay session itself must not publish.
+9. Test normal presets, imported personal profile load, /qh rp off and emergency restore. Confirm no persistent session activation after reload.
+10. Nora follows H14 unaided; Rowan tries manual and auto, declines optional features; Morgan opens companions and card without exposing private data. Record errors, time, help needed, and comprehension.
+Offline mocks do not prove native rendering, actual TRP3 compatibility, UI taint or real learner comprehension.

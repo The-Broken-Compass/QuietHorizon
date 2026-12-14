@@ -1,0 +1,30 @@
+SCENE DIRECTOR | Native acceptance checklist (not executed in WoW)
+Use matching edition builds on two accounts, ordinary party then raid. Record build,
+client, other addons, exact steps, expected/observed result and error text.
+1. Both clients /qh on. Receiver /qh scene: default off. GM saves an active scene
+   and chooses Tavern. Activate scene: no automatic message. Invite group: no
+   notice or visual change for opted-out receiver.
+2. Enable receipt. End last invitation, wait five seconds, send again. A notice
+   names sender and recipe; no settings change until local action.
+3. Preview effects (15s). Check camera untouched and previous overlay restored.
+   Reopen within 30s; apply effects only. Compare color/light and previous HUD.
+4. End invitation; verify recipient restoration without any saved-setting change.
+5. New invitation: select effects + camera; check allowed shoulder offset. Test
+   left shoulder preference, disabled camera and DynamicCam conflict.
+6. Decline, let a pending invitation expire, and test five-minute local expiry.
+7. While applied: /qh reveal, then wait; /qh scene restore; reapply and enter
+   combat, change world, leave group, start Photo Studio or Actor Stage, load a
+   profile, or use /qh default. Each permanent stop restores base presentation.
+8. Disable invitations; reload. Verify preference, no live invitation survives.
+9. Sender ends last invitation; other players who decline are not changed. Test
+   raid roster membership and restrictions; no automatic messages or approvals.
+10. Test solo Quill and standalone Horizon. Verify optional bridge is safe when
+    absent or mismatched. Quill scene association stays local; packages omit it.
+11. Verify Roleplay Card, Campfire hooks, screenshots and journal workflows still
+    work. Test legacy menus, native model rendering and protected frames separately.
+12. Human learner: Nora follows H15 from first install; Rowan tries decline and
+    effects only; Morgan follows Q14 and runs a complete scene transition with
+    another player. Record hesitations, misunderstood terms and recovery attempts.
+Limitations: cosmetic overlays, not true shaders; optional native shoulder CVar,
+not free-camera translation; ordinary party/raid transport only; no cross-edition
+network interoperability, no approval receipts or automatically shared assets.

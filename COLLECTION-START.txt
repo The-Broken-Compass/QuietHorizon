@@ -1,0 +1,97 @@
+GUIDED HELP IN GAME: Home > Tutorials, or /qh tutorial. Shift-left-click the minimap icon.
+The first safe login after each version offers Start/Resume, What is new, Later or Skip tutorial.
+Only one collection offer appears at a time. Later/Skip dismiss this version only.
+Text cycles lesson body size (100/125/150%). Move right/left moves the guide.
+Close / resume later keeps your place; scroll to read longer lessons.
+/qh tutorial replay restarts the guide; /qh tutorial resumes.
+
+BROKEN COMPASS COLLECTION | START HERE
+Beginner learning path • Forever and Retail
+
+You do not need to know roleplay, tabletop games, Lua, or other addons.
+The three addons can be installed or used separately. Install companions only
+when you want the corresponding features.
+
+WHICH ADDON SHOULD I OPEN?
+Campfire Tales (/cft): keep, tell, discover and share stories and rumors.
+The Wayward Quill (/quill): participate in or design a player-made adventure.
+Quiet Horizon (/qh): change how the game looks, compose photos, and stage art.
+
+BEFORE YOU START
+1. Identify the client you actually launch. Choose only its matching ZIP.
+2. Exit WoW fully. Find that client's Interface/AddOns folder. Extract the
+   ZIP there, so the addon folder itself contains a .toc file (the game's
+   addon manifest). Do not nest the entire ZIP's contents in another folder.
+3. For upgrades, preserve the WTF folder. With the game closed, copy it to
+   a secure local location if you need a full recovery point. It contains
+   your personal data, not just addon settings. Never send it to other people.
+4. Start WoW, open AddOns at character selection, enable the addon, log in.
+5. Press Enter to open game chat, type the slash command and press Enter.
+   A slash command opens the addon's UI; it is not something to say in RP.
+   A minimap is the small circular map in your game interface. Each addon
+   has a launcher there. If Horizon hides the map, slash commands still work.
+6. Read the START-HERE.txt inside the addon folder first. Work through one
+   numbered lesson at a time. The REFERENCE.txt contains the original detailed
+   walkthroughs, examples, options, limits and historical notes.
+
+WORDS YOU WILL SEE
+RP = roleplay: portray a fictional character with other willing players.
+IC = in character; OOC = out of character (ordinary player communication).
+GM = game master/storyteller, a player who presents and resolves a story;
+this does not mean a Blizzard employee or game administrator.
+HUD = heads-up display (health bars, map, quest tracker, etc.).
+TRP3 = Total RP 3, an optional character profile addon. Extended is a separate
+optional creation extension. Neither is necessary for ordinary use.
+A draft is unsaved working text. Save commits your changes locally; preview
+lets you inspect them; export produces a portable copy; import reads a copy.
+A package code is text, not a clickable link or an executable program. Copy
+all of it, including its header and ending if present. Check the preview and
+only accept trusted content. Ctrl+A selects all in a focused text box, Ctrl+C
+copies, Ctrl+V pastes. Do not accidentally paste long codes into game chat.
+
+STAY SAFE AND COMFORTABLE
+Start with fictional practice material, not real private information. Ask
+before capturing dialogue, passing along stories or sharing someone's details.
+Use ordinary chat to agree on expectations. Keep GM secrets and private notes
+out of public fields. Local privacy controls are not encryption; a person with
+access to your computer or a received copy can still see that material.
+Use the default interface in combat if unsure. Optional integrations must
+never be a condition for participation. If a feature is unavailable in your
+client, use the documented manual alternative rather than forcing an API.
+
+READING PATH
+New player: complete the first two lessons in one addon, then the other two.
+Casual roleplayer: learn Campfire sharing and Horizon photography; use Quill
+Player only if you want journal entries or sheets. Storyteller: complete the
+Quill Player lesson before GM lessons, then try the companion workflow.
+The guides distinguish one-person exercises from exercises requiring friends.
+
+HELP / RECOVERY
+If a launcher is hidden, use the slash command. Save or discard drafts and
+close dialogs before moving between workspaces. /qh default restores normal
+presentation when client restrictions permit; /qh reveal temporarily reveals
+it. If an addon fails, confirm edition and version, close/reopen, then /reload
+only after saving. /console scriptErrors 1 enables error reports; capture the
+first error and reproduction steps, not private exports. Disable only the
+problem addon for isolation if needed. Do not delete WTF to fix a UI issue.
+
+STATUS: alpha builds. Offline checks are not proof of native WoW behavior.
+Use the live acceptance checklist with actual clients before wider release.
+Thank you Daniel, Joanna, Rani and Cait for helping test the collection.
+Optional support: https://ko-fi.com/bc2026
+
+Optional public Roleplay Card: Quiet Horizon /qh card and /qh inspect.
+Quill sheets and Campfire rumors are optional; nothing publishes by default.
+See ROLEPLAY-CARD.txt. Native client acceptance remains pending.
+
+Connected Compass: /bc opens installed companions, local title search, review shortcuts and private relationships (Quiet Horizon). See H24 in guided help. No automatic sends or accepts.
+Shift-right-click any Broken Compass minimap icon to open the shared hub. /bc search, /bc notices and /bc relations open specific tabs.
+
+
+FOUR-PHASE WORKSHOP PREVIEW
+/bcfolklore (Campfire): anthologies, retellings, reviewed public Quill recaps.
+/bccinema (Horizon): local portrait presets, location bookmarks, timed photo composition cuts.
+/bcchronicle (Horizon): private encounter history.
+/bccreator (Quill): clean adventure templates, modules, encounters and BCRS1 rulesets.
+All four are also available from /bc Home with the corresponding addon installed.
+Use the new beginner lessons for each workspace; review and confirm transfer codes.

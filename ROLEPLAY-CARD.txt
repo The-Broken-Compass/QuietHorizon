@@ -1,0 +1,142 @@
+BROKEN COMPASS | ROLEPLAY CARD (ADVANCED PRESENTATION)
+
+WHAT: A public, per-character introduction combining a live model from Quiet
+Horizon with chosen character-sheet fields from The Wayward Quill and selected
+rumors from Campfire Tales. You need Horizon to publish or inspect. Quill and
+Campfire are optional sources; they still work by themselves. Use matching
+Forever or Retail builds on both computers. No external program is required.
+
+WHY: Give other roleplayers a reason to approach your character without reading
+a whole sheet or learning private facts. A rumor is gossip, not proof.
+
+PUBLISH YOUR FIRST CARD (outside combat)
+1. Log in and type /qh. Choose Set up card at the first-use prompt, or
+   Create / edit Roleplay Card on Home. /qh card also works. The Portrait Designer
+   is separate from the live Photo Studio. It starts unpublished.
+2. Enter your character's public name, optional title and invitation/hook.
+   Use TRP3 identity copies readable name/title only if you choose it. TRP3 is
+   not required. If its current profile cannot be verified, publication pauses.
+3. Full body is the default for new cards. Drag to rotate and wheel to zoom.
+   Full body reloads the model and resets framing; publishing is not required.
+   Drag the title to move the card window; drag the model sideways to rotate or vertically to frame. Right-drag vertically to pan without turning.
+   If the static portrait appears, click Full body to retry outside combat.
+   Rotation and zoom are disabled until the model loads. Rotate, zoom,
+   Move up/Move down and Portrait style affect
+   only the preview model. They don't move your character or the game camera.
+   Native model framing varies with the client, race and form. If the model
+   cannot be displayed, Horizon attempts a unit portrait or a question icon.
+4. Portrait style cycles background, border, lighting and model pose. Open Optional details for sheet, rumor and artwork additions.
+   Optional Quill sheet: Next sheet / none cycles through saved sheets and
+   None. Select the correct character's sheet. Click individual [ ] buttons
+   to include title, concept, abilities, inventory or conditions. [x] means
+   selected. Choosing a different sheet clears all selections. Accomplishments
+   stored as private notes are deliberately not offered. Edit the saved sheet
+   in Quill before sharing if a selected field contains spoilers.
+5. Optional Campfire rumors: Next rumor cycles eligible saved Rumor entries
+   (Public, Retelling, Anonymous only). Add / remove selects or deselects the
+   current entry; Clear rumors removes all. Select up to three. Anonymous
+   credit is redacted, but a rumor's own words may still identify someone.
+6. Optional artwork ID: type a short label such as CaptainPortrait01 (letters,
+   numbers, underscore or hyphen). Leave blank if no custom artwork exists.
+   This is just a reference to a screenshot you can share externally. Do not
+   enter a URL, file path, private detail or expect an image upload in WoW.
+7. Click Review exact card. Read the preview, including abbreviated public
+   fields (80-220 bytes each). Verify the name, hook, sheet, rumors and credit.
+   Only then click Publish. Publication permits direct card requests from
+   other players. It is not encrypted or limited to party members. Do not
+   include information you would not want another player to copy.
+8. Editing the draft unpublishes it. A saved sheet revision, changed approved
+   projection, changed rumor permission or changed TRP3 profile also invalidates
+   publication on the next request. Review and publish again. Unpublish (or
+   /qh card unpublish) stops future sharing; received copies cannot be recalled.
+
+INSPECT ANOTHER CHARACTER (two players with this Horizon version)
+1. Target the publisher and type /qh inspect, or use Home > Inspect target.
+   On clients with compatible Menu.ModifyMenu and readable unit context, the
+   native right-click menu may offer Inspect Roleplay Card. This extension has
+   not been tested in WoW. A guarded legacy post-hook is also attempted when supported; /qh inspect remains the fallback.
+2. Wait for the direct whisper handshake. A large card can take several seconds.
+   The viewer shows the sender, current accessible character model and public
+   information in Overview, Character and Rumors tabs. Dossier shows cached RP profile and local adventure and tale references. Notes are private and save locally as you type. The portrait inherits the creator's framing and style. It cannot be rotated, panned, tilted or zoomed by the viewer. Optional externally supplied artwork remains a separate view.
+   If a character leaves targeting range or you change targets, re-inspect.
+3. If artwork is advertised, Request artwork sends a one-time request to the
+   publisher. They receive a notice and may arrange sharing outside WoW. No
+   image, download link, executable, or remote path is sent by the addon.
+   Horizon cannot access screenshot files; the receiving card uses the native
+   model by default. To display trusted local artwork, install the matching TGA
+   manually and click View local artwork; Show model restores the model.
+   See H18 for the path, limitations, style controls and recovery.
+4. Close the card when finished. No persistent remote-card cache is kept.
+
+CHECK / RECOVERY
+- No published card? Ask whether the other person has published, uses the same
+  edition/build and is outside combat. Wait three seconds between requests.
+  A request expires after 24 seconds. Unavailable messaging is not a card leak.
+- If a source is missing or permission was revoked, choose None or Clear rumors
+  and review again. If TRP3's profile is unavailable, do not bypass security.
+- Use the + / - controls, drag corner, or minimize/expand for workspace size.
+  /qh default restores HUD; /qh reveal temporarily reveals hidden launchers.
+- In combat, vehicle, or other unsafe states, new card exchanges stop. No game
+  action, camera movement, automatic emote, file access or upload is performed.
+- Both parties retain control over external artwork sharing. Never install an
+  untrusted addon or executable to view a portrait.
+
+REQUEST SAFETY
+Open Request safety in the card editor/viewer or /qh card blacklist. Block a
+character name (Name-Realm for another realm), or Block current target. Use Next
+blocked and Unblock selected to manage the persistent list. Artwork notices
+also offer Block requester. Incoming card and artwork requests from blocked
+characters are ignored; blocking cancels queued exchanges with that character.
+Repeated requests are rate-limited. This is a local Horizon character blacklist,
+not Blizzard Ignore or an account-wide ban. Previously shared copies remain.
+
+MULTIPLE ROLEPLAY CARDS
+
+H17. KEEP MULTIPLE ROLEPLAY CARDS (solo, outside combat)
+WHY: A card represents a public introduction. A single game character may play
+more than one identity, disguise or alternate story. Separate drafts keep those
+identities distinct without replacing your previous work.
+DO: Type /qh card and open My cards. Click New card for an empty draft with
+full-body framing, or Duplicate to copy the current draft (including its local
+optional selections). Previous card and Next card change the active card. Or type an exact name
+ or slot number and click Go. Close
+My cards to edit the name, title, invitation and portrait as in H01. Your edits
+are saved locally as you type. Only the active card can be shared. Switching,
+creating, duplicating, importing or deleting a card stops current publication;
+Review exact card and Publish again only when you are ready. The number on My
+cards tells you which card is active. Keep up to 30 cards per game character.
+To export, open My cards > Export design, then copy the selected BCP1 text with
+Ctrl+C into a local text file. To import, paste the entire text with Ctrl+V into
+the transfer box and click Import as new card. It creates a private new card
+without replacing any old one. The export includes public name, title, hook,
+background, model framing and portrait style, not the character model itself, private data,
+Quill sheet contents or IDs, Campfire rumors or IDs, artwork, blacklist or
+publication approval. Reconnect eligible sheet and rumor sources locally via
+Optional details. A different game character has its own library; import a
+design there to reuse it. This is not a complete saved-variable backup.
+CHECK: Create a practice alternate identity and switch back. Verify your old
+name and selections remain intact and neither identity is published until you
+review again. Export the first design and import it as a new draft; verify the
+name and framing match, but the optional sources are empty. To delete an active
+card, click Delete selected twice; at least one card must remain. Deletion is
+permanent unless you have a backup. Malformed or oversized import text is
+rejected without replacing any card. Existing single-card users keep their
+draft and selections after upgrading; review and publish again. Request safety
+continues to apply to all identities. A card already received cannot be recalled.
+
+Diagnostics: /qh card diagnostics. Use matching current versions for new styles.
+
+0.5.27 | Inspection recovery
+Target another player, then /qh inspect. The model is a local preview, not published RP information. Published cards still require Quiet Horizon on the other player and an approved public card. Progress, unpublished, timeout and interrupted states appear in the card. Retry manually; /qh card diagnostics reports registration and transfer state. Close the viewer without cancelling responses to other players. Existing saved cards and protocol remain unchanged. Native testing remains required.
+
+0.5.28: Forever uses Firstname Surname, not Name-Realm. Existing blocked hyphenated names migrate. /qh card diagnostics reports TX/RX/request counters and last send result; no card contents are logged.
+
+
+INSPECTOR QUICK GUIDE (0.5.37)
+DO: Target a player and type /qh inspect. Overview: name and introduction. Character: shared sheet details. Dossier: cached RP profile, local adventures and linked tales. Rumors: published gossip. Notes: your own observations.
+CHECK: Rumors are not proven facts. Notes save as you type and are never shared. Clear the text to delete a note. Dossier may be empty; open the player in MyRolePlay or TRP3 first. Notes work even without a published card.
+
+Character Exchange (0.5.39)
+Type /qh exchange. Export card, dossier or bundle; choose what to include. To import, click Clear transfer, paste the full string, check its byte count, then Preview import and Import local copies. Select all lets you copy or replace text.
+Imports are private drafts and new records. Review and publish separately. Link a dossier to a verified target only if you choose. Private notes and external profiles are never included.
+BCP1 remains supported; BCP2 card + optional linked records, BCD1 authored local dossier, BCC1 bundle with optional dossier and extra entries.

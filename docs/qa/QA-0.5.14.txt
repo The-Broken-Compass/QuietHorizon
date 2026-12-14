@@ -1,0 +1,30 @@
+QUIET HORIZON 0.5.14 | QoL VI-A LIVE ACCEPTANCE
+Perform separately on Forever and Retail. Record client build, UI scale,
+loaded addons, frame status, reproduction steps and actual result. These are
+manual acceptance cases, not assertions of native functionality.
+1. Fresh install/upgrade: Home and Simple Studio unchanged; card data,
+   blacklist, profile names, bookmarks, pose recipes survive.
+2. Photo Advanced > Photo tools > History & locks: Amber/Moonlight/Dusk;
+   undo/redo each, branch after undo, 30 entry cap, no history after exit.
+3. Lock color; apply preset, browse film, change strength and light; confirm
+   actual displayed values retained. Unlock and change. Lock guides and test
+   aspect, grid, letterbox and caption. Lock camera and try built-in zoom,
+   shoulder, vertical and orbit buttons. Native mouse controls remain free.
+4. Check studio close/minimize, screenshot timer, sequence and combat safety
+   while History & locks is open. Locks must not obstruct restoration.
+5. Keybindings: assign and unassign all 5 new shortcuts; test outside combat,
+   photo and gameplay film cycles, inspect with consenting player. No default
+   binding conflicts or automatically performed emotes.
+6. HUD layout: try each eligible frame with a small move/scale, reset, reload,
+   Reveal, Default, Roleplay, Photo Studio. Confirm original anchor preserved;
+   protected or multi-anchor frames should show unsupported status and not move.
+7. Enter combat with a supported adjustment and request reset. No protected
+   geometry writes or errors; on return to safe state verify restoration.
+8. Test Blizzard Edit Mode and installed replacement UI (e.g. ElvUI/SexyMap).
+   Horizon should not fight detected owners or overwrite external changes.
+   Verify player frame sizing remains independent from its relative position.
+9. Smart HUD on/off: equipment, bag, target-health, level events; reveal duration
+   expires and a zero-opacity native minimap remains concealed.
+10. Run H19-H20 as an actual novice, casual roleplayer and storyteller. Record
+    confusion, task success, clicks, recovery, scaling and readability. Verify
+    base collection and cross-addon scenario before beta. No live results yet.

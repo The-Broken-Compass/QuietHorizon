@@ -1,0 +1,10 @@
+LIVE ACCEPTANCE: 0.5.13 / both editions
+1. Publish a basic card, inspect from a second user; check full-body model and all tabs.
+2. Change each style, review and publish; test animation, light, border, zoom.
+3. Verify the model fallback when target disappears or enters combat.
+4. With a trusted matching TGA installed, choose View local artwork then Show model; repeat without asset. No automatic art downloads.
+5. Right-click player/party/raid unit outside combat; inspect if available. Retarget before click; wrong GUID must not be inspected. Check taint logs and combat menus.
+6. Retry a timed-out request manually; /qh card diagnostics reports no private data. Test blacklist, revocation, identity switching.
+7. My cards > enter exact name or slot > Go; duplicates must require slot selection. Import/export styled draft and re-approve.
+8. Check at 720p/1080p, scale/minimize, keyboard focus and three personas.
+Native rendering, menu taint, messaging and human comprehension pending.

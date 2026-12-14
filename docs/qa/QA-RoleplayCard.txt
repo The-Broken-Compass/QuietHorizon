@@ -1,0 +1,36 @@
+BROKEN COMPASS ROLEPLAY CARD | LIVE ACCEPTANCE (PENDING)
+Run separately on Forever and Retail. Two accounts/players in supported direct
+whisper range. Test with clean SavedVariables AND upgraded QoL III profiles.
+Mark PASS / FAIL / BLOCKED, record client build, addons, error and reproduction.
+
+01. Horizon alone: create card with name/title/hook, publish only after review.
+02. Horizon-only viewer + publisher with all three: receive selected sheet
+    fields and up to three eligible rumors; verify private notes absent.
+03. Select another character sheet, check field choices reset; change alts;
+    change TRP3 profile; verify old publication does not silently follow.
+04. Public/Retelling/Anonymous entries appear; Personal/Confidential/Private
+    and Tale entries do not. Inspect Anonymous credit and verify exact preview.
+05. Edit sheet (including private notes), delete selected source, or revoke
+    rumor permission; old publication unavailable; re-review to publish.
+06. Revoke during queued transfer: receiver never completes old packet.
+07. Inspect an unpublished card, no-addon target, mismatched edition, and target
+    changed mid-request; verify unavailable/timeout with no wrong portrait.
+08. Check UI sizing, scrolling, typing, focus, compact/expand, escape, and no
+    overlap at common resolutions and UI scales. Restore hidden minimap.
+09. Live PlayerModel across races, outfits, forms and mounted characters;
+    rotate, zoom, height, background; confirm actual model rather than a
+    frozen/incorrect appearance. Fallback icon if model APIs fail.
+10. Right-click player/party/enemy/raid unit menus where supported; confirm
+    native Inspect, invite, copy name and other actions remain functional.
+    Legacy/unsupported menu: /qh inspect must work. Report native taint errors.
+11. Artwork ID blank vs supplied: button absent vs present; request notifies
+    correct publisher only once, no file access/download, close prompt safely.
+12. Combat/vehicle/reload/logout, target changes and interrupted messages:
+    pending exchanges cancel, nothing sent while restricted; check native UI.
+13. Horizon absent: Quill and Campfire workflows remain independent. Test
+    same-edition upgrades and existing quest/tale/illustration bridges.
+14. Both personas and actual new users: create, review, inspect and unpublish
+    without coach input; ask what becomes public and why portrait may differ.
+
+OFFLINE STATUS: see development package regression-results and parity logs.
+Tests use simulated clients and widget mocks, not a real WoW engine.

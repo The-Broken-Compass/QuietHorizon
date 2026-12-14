@@ -1,0 +1,23 @@
+BROKEN COMPASS QUALITY OF LIFE RELEASE / LIVE QA
+
+Both clients: run independently; backup WTF before upgrading; use only the correct client archive. Existing saved-variable names, file formats, library content and companion bridges are unchanged.
+
+CFT and Quill:
+1. Open from minimap; check - and + header controls; verify size and input/caret/selection. Check at different game resolutions and UI scales.
+2. Minimize with _ on a saved record; move the compact launcher, expand; verify the same selected record and workspace. Check closing launcher and reopening normally.
+3. Try minimizing with an unsaved draft and with a dialog open: should refuse rather than lose edits.
+4. Switch Quill Player / GM, verify each layout fits. Test a saved tale's Quill and Horizon links after resizing.
+5. Reload; size preference should persist. Use /quill window reset or /cft window reset.
+
+Quiet Horizon:
+6. /qh > Appearance > Smart HUD & frame controls. It is off by default. Choose target/party/aura opacity independently and set duration to 4 seconds; close expanded settings.
+7. Enable Smart HUD, select a target, change health, accept a quest, receive a buff or chat message, and gain experience. Relevant faded frames should briefly restore; no chat content or health numbers are stored or transmitted. Native events may vary.
+8. Wait for fade; disable Smart HUD and verify event reveals stop. Enter combat and verify normal HUD; exit combat and verify preferred opacity returns. Check /qh default, including with another UI addon.
+9. In Photo Studio choose the 10-second countdown, minimize, capture, and expand. Ensure no controls or guides are captured.
+10. Bind Emergency restore normal HUD in WoW's AddOns bindings. Test outside combat and while protected state changes defer restoration.
+
+LIMITATIONS: Only the supported native frames are managed; frames concealed using opacity can retain native click targets. Quest changes reveal the tracker; a completely hidden native minimap requires manual reveal. No native client or multiplayer acceptance was run here. New automated coverage is mock UI/events, not proof of native rendering.
+
+RESULT: 78/78 offline regression scripts passed (39 per edition), including added checks inside existing UI and Horizon modes suites. Five portable-format/bridge Lua checks plus editor and manifest checks passed. 146 Lua files parsed using texlua (Lua 5.3, not the native client). Shared workspace code is byte-identical across CFT and Quill editions.
+
+DEFERRED: advanced profile exchange, favorites/recent action lists, pose recipes, contextual help tours, photo sequences, before/after, additional frame sizing, Roleplay Mode extensions and consent-based Quill Scene Director. No new networking, gameplay automation, or shader injection in this update.

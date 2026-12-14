@@ -1,0 +1,30 @@
+QUIET HORIZON 0.5.4 | QA
+
+OFFLINE: Seven Horizon test scripts passed per edition using LuaTeX's Lua
+runtime and mock WoW APIs. This includes the expanded modes.lua suite,
+companion model/bridge integration, graphics, roleplay, smoke, stage data
+and tracks. All 16 Lua source files compiled per edition. Native game
+rendering, API availability, animations and combat behavior are not verified.
+
+LIVE ACCEPTANCE (run separately in Forever and Retail)
+[ ] Open /qh, Appearance. Enable gameplay overlays. Search film choices.
+[ ] Choose Bright sun, Snow / desert glare, and Dim interior correction.
+[ ] Adjust dim and lift separately. Neutral restores both to zero.
+[ ] Verify overlays do not capture clicks and suspend for Reveal/Default/combat.
+[ ] Open /qh photo. Verify independent tint and light settings.
+[ ] Search native Actions for wave; select, confirm one emote. Try kneel, stand,
+    read, mountspecial (when mounted), and weapon toggle if available.
+[ ] Search for an unavailable name: list shows zero matches; no action fires.
+[ ] Open a picker then minimize, expand, capture and exit; no orphan controls.
+[ ] Record original dynamic-pitch settings. Adjust Vertical framing; verify
+    framing changes only when supported. Reset lens restores original values.
+[ ] Save/load a slot and named bookmark with light and framing changes.
+[ ] Enter combat while in Photo Studio; verify HUD/camera restoration when safe.
+[ ] Verify unavailable framing is disabled and other camera addons are respected.
+[ ] Test Actor Stage Aim height (true local scene translation), stage saving,
+    and return to Quill/Campfire. Verify no companion data is modified.
+[ ] Reload, verify appearance preferences and existing saved compositions.
+[ ] Verify minimap arrow and quest-area shading remain hidden in Photo Studio.
+
+Report edition, addon version, test steps, original/observed behavior, Lua
+errors and screenshot. Use /console scriptErrors 1 and /reload before testing.

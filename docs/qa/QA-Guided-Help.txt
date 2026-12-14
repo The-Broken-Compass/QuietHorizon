@@ -1,0 +1,26 @@
+QoL VI-B live acceptance checklist (repeat Forever and Retail)
+1. Install one addon alone; log in outside combat. One optional welcome panel.
+   Later -> no repeat at reload on same version; existing commands still work.
+2. Fresh profile with all three installed: one offer at a time. Start, Later,
+   Skip tutorial on different addons. No stack, no chat or sharing side effects.
+3. Horizon H01 begins with roleplay card Why; Next -> Try -> Open Roleplay Card.
+   No publication before explicit review. Drag guide aside, Close then reopen.
+4. Quill Q01 Quick play, optional sheet Q02, then Q05 quest and Q06 campaign;
+   verify no sample loaded automatically. CFT C01/C02 private practice entry.
+5. Shift-click each minimap icon; existing normal/right clicks still work.
+   Test Help / Tutorials menu paths and slash commands even with minimap hidden.
+6. Search for "blacklist", "permission", "character sheet" and an exact ID.
+   Find next cycles matches; no match is harmless. Back/Next and Replay work.
+7. Open long lessons at common UI scales. Scroll to the final sentence; drag
+   guide without triggering tools. Test keyboard focus, escape, readability.
+8. Enter combat with an open guide; it hides, progress survives; no unsolicited
+   prompt while in combat. With pending offer type in chat; it waits.
+9. In Horizon studio, pending companion offers wait. Open a guide manually,
+   start clean capture; it is hidden in the resulting screenshot. Reopen later.
+10. Upgrade from prior release; prompt offered once. What's new describes
+    onboarding. Later and Skip do not erase any content or old progress.
+    Simulate a later real version bump in a separate QA build; skipped and
+    completed users get the new offer, previous reading position is preserved.
+11. Log to another character: Horizon and CFT new-character state is separate;
+    Quill account-level state persists. No card/sheet/rumor sharing triggered.
+12. Use three-persona human learner exercises from QOL6B-PERSONA-REVIEW.md.

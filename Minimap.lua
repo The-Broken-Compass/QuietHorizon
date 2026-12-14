@@ -49,6 +49,7 @@ local function choose(mode)
 end
 local function refreshMenu()
     if not menu then return end
+    if menu.barToggle then menu.barToggle:SetText(Q:DB().quickbar and "Hide quick bar" or "Show quick bar") end
     local active=Q:Mode()
     for name,b in pairs(menu.modeButtons) do
         if name==active then b:LockHighlight() else b:UnlockHighlight() end
@@ -56,7 +57,7 @@ local function refreshMenu()
 end
 local function makeMenu()
     menu=CreateFrame("Frame","QuietHorizonMinimapMenu",UIParent,"BackdropTemplate")
-    menu:SetSize(188,226)
+    menu:SetSize(188,Q.Tutorial and 361 or 361)
     menu:SetFrameStrata("DIALOG")
     menu:SetClampedToScreen(true)
     menu:EnableMouse(true)
@@ -70,19 +71,38 @@ local function makeMenu()
     menu.modeButtons={}
     for i,name in ipairs(modes) do
         local mode=name
-        local item=CreateFrame("Button",nil,menu,"UIPanelButtonTemplate")
+        local item=(Q.newButton and Q.newButton(menu) or CreateFrame("Button",nil,menu,"UIPanelButtonTemplate"))
         item:SetSize(164,24)
         item:SetPoint("TOP",menu,"TOP",0,-32-(i-1)*27)
         item:SetText(mode)
         item:SetScript("OnClick",function() choose(mode) end)
         menu.modeButtons[mode]=item
     end
-    local photo=CreateFrame("Button",nil,menu,"UIPanelButtonTemplate")
+    local photo=(Q.newButton and Q.newButton(menu) or CreateFrame("Button",nil,menu,"UIPanelButtonTemplate"))
     photo:SetSize(164,24); photo:SetPoint("TOP",menu,"TOP",0,-140); photo:SetText("Photo Studio")
     photo:SetScript("OnClick",function() closeMenu(); if Q.TogglePhoto then Q:TogglePhoto() end end)
-    local stage=CreateFrame("Button",nil,menu,"UIPanelButtonTemplate")
+    local stage=(Q.newButton and Q.newButton(menu) or CreateFrame("Button",nil,menu,"UIPanelButtonTemplate"))
     stage:SetSize(164,24); stage:SetPoint("TOP",menu,"TOP",0,-167); stage:SetText("Actor Stage")
     stage:SetScript("OnClick",function() closeMenu(); if Q.ToggleActorStage then Q:ToggleActorStage() end end)
+    if Q.OpenRoleplayMode then
+        local rp=(Q.newButton and Q.newButton(menu) or CreateFrame("Button",nil,menu,"UIPanelButtonTemplate"))
+        rp:SetSize(164,24);rp:SetPoint("TOP",menu,"TOP",0,-194);rp:SetText("Roleplay session")
+        rp:SetScript("OnClick",function() closeMenu();Q:OpenRoleplayMode() end)
+    end
+    local card=(Q.newButton and Q.newButton(menu) or CreateFrame("Button",nil,menu,"UIPanelButtonTemplate"))
+    card:SetSize(164,24);card:SetPoint("TOP",menu,"TOP",0,-221);card:SetText("Roleplay Card")
+    card:SetScript("OnClick",function() closeMenu();if Q.OpenRoleplayCard then Q:OpenRoleplayCard() end end)
+    if Q.Tutorial then
+        local help=(Q.newButton and Q.newButton(menu) or CreateFrame("Button",nil,menu,"UIPanelButtonTemplate"))
+        help:SetSize(164,24);help:SetPoint("TOP",menu,"TOP",0,-248);help:SetText("Help / tutorials")
+        help:SetScript("OnClick",function() closeMenu();Q.Tutorial.open(false) end)
+    end
+    menu.barToggle=(Q.newButton and Q.newButton(menu) or CreateFrame("Button",nil,menu,"UIPanelButtonTemplate"))
+    menu.barToggle:SetSize(164,24);menu.barToggle:SetPoint("TOP",menu,"TOP",0,-275)
+    menu.barToggle:SetScript("OnClick",function() Q:Set("quickbar",not Q:DB().quickbar);refreshMenu() end)
+    local config=(Q.newButton and Q.newButton(menu) or CreateFrame("Button",nil,menu,"UIPanelButtonTemplate"))
+    config:SetSize(164,24);config:SetPoint("TOP",menu,"TOP",0,-302);config:SetText("Quick bar settings")
+    config:SetScript("OnClick",function() closeMenu();Q:OpenQuickBarSettings() end)
     local hint=menu:CreateFontString(nil,"OVERLAY","GameFontDisableSmall")
     hint:SetPoint("BOTTOM",menu,"BOTTOM",0,7)
     hint:SetText("Esc to close")
@@ -135,6 +155,8 @@ local function makeButton()
         GameTooltip:AddLine("Quiet Horizon",.66,.88,.84)
         GameTooltip:AddLine("Current view: "..(Q:Mode() or "Default"),1,1,1)
         GameTooltip:AddLine("Left-click: Settings",1,1,1)
+        GameTooltip:AddLine("Shift-left-click: Guided help / tutorials",.85,.85,.75)
+        GameTooltip:AddLine("Shift-right-click: Connected Compass",.85,.85,.75)
         GameTooltip:AddLine("Right-click: Modes / Studios",1,1,1)
         GameTooltip:AddLine("Middle-click: Reveal HUD",1,1,1)
         GameTooltip:AddLine("Drag: Move around minimap",.75,.75,.75)
@@ -158,6 +180,8 @@ local function makeButton()
     button:SetScript("OnMouseDown",function() if not dragging then suppressClick=false end end)
     button:SetScript("OnClick",function(_,which)
         if dragging or suppressClick then return end
+        if which=='RightButton' and BrokenCompassConnected and type(IsShiftKeyDown)=='function' and IsShiftKeyDown() then closeMenu();BrokenCompassConnected.open('Home');return end
+        if which=='LeftButton' and Q.Tutorial and type(IsShiftKeyDown)=='function' and IsShiftKeyDown() then closeMenu();Q.Tutorial.open(false);return end
         if which=="RightButton" then toggleMenu()
         elseif which=="MiddleButton" then closeMenu(); Q:Reveal()
         else closeMenu(); Q:OpenPanel() end

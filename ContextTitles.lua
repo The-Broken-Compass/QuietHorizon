@@ -10,7 +10,7 @@ local function ready()
     local d=Q:DB()
     return d and d.enabled and d.zoneTitles and not (Q.PhotoActive and Q:PhotoActive())
         and not (Q.StageActive and Q:StageActive()) and not Q:SafetyActive()
-        and not (Q.panel and Q.panel:IsShown())
+        and not (Q.panel and Q.panel:IsShown() and not Q.panel.qhCompact)
 end
 local function zone()
     local z=safe(GetZoneText)

@@ -27,8 +27,8 @@ local function bridge(name)
     if b.version==1 and b.edition==Q.edition then return b end
 end
 function R.status()
-    return ("TRP3: %s  |  Quill: %s  |  Campfire: %s"):format(
-        type(tbl(_G.TRP3_API).profile)=="table" and "ready" or "off",
+    return ("RP profile: %s  |  Quill: %s  |  Campfire: %s"):format(
+        (type(tbl(_G.TRP3_API).profile)=="table" or Q.ProfileReader and Q.ProfileReader.available()) and "ready" or "off",
         bridge("BrokenCompassQuillBridge") and "ready" or "off",
         bridge("BrokenCompassCampfireBridge") and "ready" or "off")
 end
@@ -110,7 +110,7 @@ function R.open(ref)
     end
     return false,"Install the optional companion update for direct navigation, or open the source manually."
 end
-function R.identity(unit,expectedGUID)
+local function trpIdentity(unit,expectedGUID)
     local ok,result=pcall(function()
         if unit~="player" and unit~="target" then return end
         if Q:SafetyActive() then return end
@@ -138,9 +138,40 @@ function R.identity(unit,expectedGUID)
         local title=plain(ch.FT,100);if title=="" then title=plain(ch.TI,100) end
         local name=plain(plain(ch.FN,60).." "..plain(ch.LN,60),100)
         if name=="" then return end
-        return {name=name,title=title,role=plain(ch.CL,80),race=plain(ch.RA,80)}
+        local st=tbl(p.character);return {name=name,title=title,role=plain(ch.CL,80),class=plain(ch.CL,80),race=plain(ch.RA,80),occupation=plain(ch.OC,100),currently=plain(st.CU,600),status=st.RP==1 and "IC" or st.RP==2 and "OOC" or "Unknown"}
     end)
     return ok and result or nil
+end
+function R.identity(unit,expectedGUID)
+ if Q:SafetyActive() then return end
+ local P=Q.ProfileReader
+ if unit~='player' and (unit~='target' or not expectedGUID or call(UnitGUID,'target')~=expectedGUID or call(UnitIsPlayer,'target')~=true) then return end
+ local name=P and P.unit(unit)
+ if P and unit~='player' and name and P.ignored(name) then return end
+ local v=trpIdentity(unit,expectedGUID); if v then v.provider='TRP3';return v end
+ if P then return P.read(name,unit=='player') end
+end
+function R.reference(peer)
+ local P=Q.ProfileReader;if not P or not peer or Q:SafetyActive() or (Q.Card and Q.Card.net.blocked(peer.name)) or P.ignored(peer.name) then return end
+ -- Resolve against the currently accessible unit, never a similarly named target.
+ local u=Q.Card.net.unit(peer.unit); if not u or u.guid~=peer.guid or u.key~=peer.key then return end
+ local v
+ if peer.unit=='target' then v=R.identity('target',peer.guid) end
+ if not v then v=P.read(peer.name,false) end
+ return v
+end
+function R.dossier(peer)
+ local P=Q.ProfileReader;if not P or not peer or Q:SafetyActive() or Q.Card.net.blocked(peer.name) or P.ignored(peer.name) then return 'No accessible character reference.' end
+ local text={P.text(R.reference(peer))}
+ if Q.RelationshipJournal then local r=Q.RelationshipJournal.summary(peer);if r~='' then text[#text+1]=r end end
+ if Q.Chronicle then local history=Q.Chronicle.summary(peer);if history~='' then text[#text+1]=history end end
+ if Q.Exchange then local imported=Q.Exchange.references(peer);if imported~='' then text[#text+1]='\n'..imported end end
+ for _,item in ipairs({{'BrokenCompassQuillBridge','Local adventure associations'},{'BrokenCompassCampfireBridge','Locally linked tales and rumors'}}) do
+  local b=bridge(item[1]);local rows=b and call(b.characterReferences,peer.name) or {};text[#text+1]='\n'..item[2]
+  for i,r in ipairs(tbl(rows)) do if i>12 then break end;text[#text+1]=plain(r,180) end
+  if #rows==0 then text[#text+1]='None available.' end
+ end
+ return table.concat(text,'\n')
 end
 function R.linked(ref)
     local out={}

@@ -24,7 +24,7 @@ function Q:BuildStageGizmo(view,scene,B)
         if ok and Q.safe(x) and Q.safe(y) and type(x)=="number" and type(y)=="number" then return x,y end
     end
     for i,d in ipairs(defs) do
-        local b=CreateFrame("Button",nil,root,"UIPanelButtonTemplate");b:SetSize(28,24);b:SetText(d[1])
+        local b=(Q.newButton and Q.newButton(root) or CreateFrame("Button",nil,root,"UIPanelButtonTemplate"));b:SetSize(28,24);b:SetText(d[1])
         local fs=b.GetFontString and b:GetFontString()
         if fs then fs:SetTextColor(d[6],d[7],d[8]) end
         G.buttons[i]=b

@@ -1,0 +1,8 @@
+NATIVE RETEST: PENDING
+1. Outside combat, open /qh card on an unpublished draft, including a Skyborne character in Forever. Expect full-body model, not circular portrait.
+2. Rotate/zoom, click Full body; expect native camera reset, no publication.
+3. Close/reopen and minimize/expand; model remains available or reloads. Minimize tooltip reads Minimize.
+4. If fallback appears, confirm rotate/zoom are disabled, click Full body to retry. If still unavailable, report edition/build, race/form, equipment-window behavior and any Lua error.
+5. Review and publish only if desired; verify same settings reset does not invalidate publication. Verify another player can inspect, toggle local artwork, and return to the model.
+
+6. Drag the title on the editor, viewer and manager; verify window movement and release. Minimize and drag the compact card title, then expand; verify rotation and text editing still work.

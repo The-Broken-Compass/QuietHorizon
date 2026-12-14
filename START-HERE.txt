@@ -1,0 +1,635 @@
+Right-edge bookmarks switch sections. Finish the in-game guide for a reminder: README.txt contains the full tutorials and examples.
+
+EDITIONS: Forever and Retail | 0.5.42
+Install in World of Warcraft\_forever_\Interface\AddOns\ (Forever)
+or World of Warcraft\_retail_\Interface\AddOns\ (Retail)
+Expected manifest: QuietHorizon\QuietHorizon_Mainline.toc (Retail) or QuietHorizon_Camelot.toc (Forever)
+
+QUIET HORIZON | A BEGINNER'S IMMERSION AND PHOTO GUIDE
+Read COLLECTION-START.txt if you are new to addons. Start with H01-H04; the
+Photo Studio and Actor Stage lessons are independent. REFERENCE.txt is the full manual.
+
+IN GAME: /qh tutorial opens guided help. Use Next, Back, Find next,
+Close / resume later, Skip guide or Replay. Each new addon version offers the
+guide once; Later dismisses this version only. Shift-click the minimap icon
+to reopen it, or use /qh tutorial replay to start from the beginning.
+Text cycles lesson size (100/125/150%); Move right/left moves the guide.
+Scroll to the end of each step; Close / resume later keeps your place.
+
+H01. Create your first Roleplay Card
+WHY: Introduce your character to other roleplayers. You can keep it private.
+DO: Type /qh card. Enter a name, then click Review exact card. Left-drag to turn; right-drag to pan; scroll to zoom. Click Full body if the model is missing. Drag the corner to resize.
+CHECK: Publish only to share. Unpublish stops new requests. Request safety blocks unwanted players (blacklist). Click an exposed book or its title to bring it forward.
+
+Detailed reference (optional):
+WHY: A card is an optional public introduction that helps other roleplayers
+recognize your character and find a reason to approach. It does not require a
+character sheet, TRP3, a screenshot or any other addon.
+DO: Type /qh to open Horizon. The first-use guide offers Start guide, Later or Skip tutorial.
+Follow H01 in the guided help, or click Create / edit Roleplay Card on Home at any time.
+Home > Tutorials reopens help. Text enlarges only the lesson body; Move right/left
+shifts the guide if it covers your controls. Close / resume later preserves your place.
+/qh card opens the same editor. Enter your public name, optional title and a
+short invitation such as Ask me about the missing compass. The native full-body
+model is the starting view. Drag the model to rotate, use the mouse wheel to
+zoom, or use the labelled buttons. Full body reloads the native model and resets framing. Publishing is not required. If you see a small portrait instead of a 3D model, click Full body to retry outside combat. Rotation and zoom are unavailable until the model loads. Rendering depends on the client and accessible character. Drag the title to move the window. Drag the model sideways to rotate and vertically to pan; right-drag vertically to pan without rotating. Move up/down are alternatives. Full body resets framing. Portrait style offers eight background images and model-only animations; Replay animation repeats the selection. Some models cannot perform every animation.
+Only the public name is required. Changes are local private drafts; you may close
+the editor and come back later. Click Review exact card. Check the public text
+and portrait, then Publish only
+if you want other Horizon users to request it. You may leave it unpublished.
+Optional details is for later: sheet fields, eligible rumors and external
+artwork. You do not need these to make a card. See H14 for optional details and inspection. For supported editable text fields, Tab moves to the next visible enabled field in the same form and Shift-Tab moves back; Escape clears focus. The guide Editor button cycles editor text size; /qh text 125 or /qh text 150 also enlarges editor text, /qh text 100 restores it. Short fields may be capped to fit. These settings do not enlarge all labels; use window scaling for the rest.
+CHECK: After publishing, ask a willing player with matching Horizon to target
+and /qh inspect you. Unpublish stops future sharing, not previously received
+copies. Request safety opens a persistent character blacklist; block a name
+or current target, then use Next blocked and Unblock selected to manage it.
+/qh card blacklist opens the same panel. Blocked requests are silently ignored;
+this is not Blizzard Ignore. Repeated requests are rate-limited. No screenshot
+file is transferred. If the minimap is hidden, use /qh card directly. My cards opens the optional
+identity library when you need multiple cards; see H17.
+
+H02. Clear screen clutter
+WHY: Clear screen clutter without losing game controls.
+DO: Type /qh. Use the right-hand tabs to try Explore, Roleplay or Adventure. Choose Default to return to your normal view.
+CHECK: /qh reveal brings back the game controls for 12 seconds. /qh default restores your normal view when safe.
+
+Detailed reference (optional):
+WHY: Immersion reduces visual clutter; it never removes game abilities or quests.
+DO: /qh opens settings. Try Explore (balanced view), Roleplay (more hidden bars),
+Adventure (more readable gameplay HUD), then Default (original presentation).
+The movable quick bar at screen top defaults to icons; drag :: to move.
+/qh bar toggles it; /qh barreset resets position. Left-click the minimap icon
+for settings, right-click for photo/stage options; middle-click to reveal HUD; drag to move.
+CHECK: /qh default restores the original HUD/camera when permitted, without
+clearing preferences; /qh reveal reveals HUD for 12 seconds. /qh status
+reports camera support/conflicts; /qh minimapreset restores the launcher.
+Never stay in a view that makes you uncomfortable. Use Default immediately.
+
+H03. Adjust your camera and interface
+WHY: Move the camera and change which game controls you see.
+DO: Open Advanced to change camera position or hide game controls. In Appearance, change your character frame size. /qh map show brings back the minimap.
+CHECK: Use /qh default if anything is missing or uncomfortable. Hidden controls may still be clickable; combat restores managed visibility.
+
+Detailed reference (optional):
+WHY: Shoulder offset moves the framing to one side; it is different from zoom
+(distance) or pitch (up/down viewing angle). Keep the UI you actually use.
+DO: In /qh choose Advanced for detailed HUD and camera controls. Use /qh left, right or center and the shoulder slider; zoom with mouse
+wheel. Disable shoulder camera if desired. In settings adjust quest tracker,
+map, chat, utility and Action bars and XP opacity (transparency). At 0% bars
+are visually hidden but keybindings and click targets remain. Hover/reveal to
+recover. /qh map hide uses native concealment to remove minimap arrow/shading;
+/qh map show restores it. At 0% all minimap launchers disappear too.
+Appearance: Hide player frame and Player frame size (50-150%); preview HUD to
+see effect. Transparent player frame may still receive clicks. Combat reveals
+it; protected scale changes defer. Smart HUD & frame controls: opt in, choose
+Target/focus, party and aura opacity and reveal time 2-20 seconds. Health,
+target, party, quest, aura, XP and chat events can reveal managed HUD elements;
+fully hidden minimap stays hidden. /qh smart on/off. Safety takes precedence.
+Use Restore defaults in Smart HUD or Reset appearance to undo those settings.
+CHECK: Reveal and Default work without minimap. Combat/vehicle/safety restores
+managed visibility. Other UI addons may own frames; don't force conflicts.
+
+H04. Change the look of the game
+WHY: Make bright or dark scenery easier to look at.
+DO: On Home, click Film or Light to cycle looks. Effects off removes them. Advanced > Appearance has finer adjustments. Use -/+ to resize and _ to minimize.
+CHECK: These effects change screen colors, not the game world. Click Default to return to normal. Drag the title to move the window.
+
+Detailed reference (optional):
+WHY: A subtle tint changes atmosphere; dimming or light lift may make a scene
+more comfortable. Effects are screen overlays, not shaders or true exposure.
+DO: /qh Home: click Film to cycle through all 24 looks; Light cycles through
+seven corrections. Effects off disables overlays. Choose an enabled view such
+as Explore first. Advanced > Appearance offers Browse films for direct choice, adjust tint strength, vignette (darkened edges),
+letterbox (cinematic bars), and Light correction presets. Bright sun or Snow/desert
+glare dims; Dim interior/Very dark lifts the whole image; Washed out/deeper
+tone dims, not true contrast recovery. Neutral/reset light resets dim/lift only.
+Dimming 0-45%, lift 0-30%. /qh effects on/off; Preview HUD. Gameplay and photo
+settings are separate. Enhanced graphics optionally adjusts supported native
+CVars (game settings); may cost FPS; /qh graphics off restores. No injection.
+Use Reduce motion, high-contrast guides, optional Smooth shoulder and Travel
+view (mounted/swimming/taxi), if useful. Safety overrides travel and effects.
+Header -/+ or bottom-right grip scales; drag window; _ minimizes, +
+returns. Each window remembers size. WoW Keybindings > AddOns > Quiet Horizon:
+assign optional toggle, reveal, capture, cycle modes and Emergency Default.
+CHECK: Compare subtle effects with Default, and turn off if distracting.
+If motion is uncomfortable, center/disable camera. No default key overwritten.
+
+H05. Take your first screenshot
+WHY: Take a clean picture of the live world.
+DO: Type /qh photo. Choose a view, adjust the camera, then Capture. Use the timer if you need time to pose.
+CHECK: Exit Photo returns to gameplay. Screenshots go to WoW's Screenshots folder. /qh default helps if the HUD is missing.
+
+Detailed reference (optional):
+WHY: Photo Studio photographs the live game world, not an editable model stage.
+DO: Choose a quiet safe location. /qh photo. Choose Portrait, Landscape or
+Detail starting point, Closer/Farther or mouse-wheel zoom. Click Film and Light
+to cycle. Simple Capture takes one still. Choose Advanced for orbit/pitch buttons
+where supported or drag the actual camera; shoulder offset -3 to +3. Vertical
+framing adjusts native dynamic-pitch field-of-view padding when supported;
+not a free-camera height control. Reset lens restores lens settings safely.
+Use Film choices and Light correction, vignette/letterbox, Free/Portrait/Square/
+Wide/Ultra aspect masks, Thirds/Center/Golden/Safe/comic planning guides. Masks
+are not cropping. Guides disappear in clean screenshots. Optional caption is
+visible in output; review text. Use three slots or eight named bookmarks to
+store settings, not world position/yaw/pitch. Header _ collapses to compact bar
+with Capture/x; + resumes without ending the session. Resize as needed.
+CHECK: Capture now or choose 3/5/10 second timer, cancel if needed. Controls,
+pickers and guides hide during the native screenshot. Find image in the active
+client's Screenshots folder; Horizon cannot read pixels or create a gallery.
+Escape, Exit Photo or /qh photo exit restores HUD/lens when permitted. Combat,
+vehicles, death or mode change exits. Some external UI may remain visible.
+
+H06. Make your character pose
+WHY: Give your character an expression or pose in a picture.
+DO: Photo Studio > Emotes & actions. Search for Sit, Wave or another action, then choose it. Take a photo when ready.
+CHECK: Nearby players may see or hear live emotes. Some actions have no animation; choose Stand or cancel to stop where supported.
+
+Detailed reference (optional):
+WHY: Character gestures make an image expressive; live emotes are real actions
+visible to others, unlike private Actor Stage poses.
+DO: Photo Studio > Emotes & actions opens a searchable paginated
+list of exposed emote tokens plus featured/fallback emotes. Advanced retains
+quick Sit/Kneel/Stand. Search wave, choose
+/wave deliberately. Try dance, bow or salute. Weapon draw/sheathe, mount special
+or cancel emote only where supported. Not all tokens animate, and race/form/
+mount can limit actions. Use countdown for timing, not repeated automatic actions.
+CHECK: Observe real animation/chat. No looping, protected movement, forced
+poses, freezing the world or manipulating other players. Use Stage for freezing.
+
+H07. Build a private 3D scene
+WHY: Arrange models in a private scene without moving your real character.
+DO: Type /qh stage. Start with your character model. Select it and try the position controls.
+CHECK: Changes affect only the local preview, not real players. Exit the stage to return to the game.
+
+Detailed reference (optional):
+WHY: Actor Stage is a private addon-owned 3D preview, separate from live Azeroth;
+you can move/freeze local models without changing anyone's actual character.
+DO: /qh stage; Self appears in slot 1. Actors: add Self/Target/Pet or known
+creature display ID (visual model identifier, not a quest NPC ID). Up to eight
+slots including props. Select slot, change X depth/Y sideways/Z height, yaw
+(rotation), scale. Reset transform as needed. Edit: use projected X/Y/Z/R/S
+handles or numeric sliders/nudges; lock to protect placement. Cast: rename,
+duplicate, show/hide/remove, organize local actors and preview equipment via
+item ID/link, hand selection, draw/sheathe, undress/remove slots. Does not change
+actual gear. Undo/redo in Edit for supported stage edits. Model support varies.
+CHECK: Duplicate Self, move the duplicate sideways and turn toward the first.
+If target unavailable, use Self; exact projection may differ by client. Do not
+assume a failed model ID is a missing actual NPC. Use numeric fallback.
+
+H08. Pose and dress a model
+WHY: Try a pose or prop on a local actor.
+DO: In Actor Stage, select an actor. Use Poses or Actors to choose a pose; try wardrobe or props when available.
+CHECK: Some models do not support a pose or item. Reset or choose a different one. Nothing changes your live equipment.
+
+Detailed reference (optional):
+WHY: Poses and props tell the story visually, without forcing live emotes.
+DO: Poses: search built-in/saved animation names or IDs; Apply selected pose.
+Actors: set animation/variation, speed, starting offset, Apply animation,
+Freeze actor or Freeze all; Play all resumes. Save pose in Poses after naming.
+Saved offset/pause is not exact elapsed frozen frame; adjust offset deliberately.
+Props: known display/model-file ID or M2 (native model) path in matching category;
+Add, place using Actors, optionally name and Save selected prop. Add favorite
+reuses it. No model-file extraction or full asset catalog. Cast can preview
+compatible wardrobe, save/apply available wardrobe presets; equipment/skins
+are client/model dependent. Effects can adjust per-actor opacity, desaturation,
+particle scale or supplied native visual-kit ID if supported.
+CHECK: Freeze one model, then resume; save a pose and reapply. If an animation
+or wardrobe fails, use another compatible pose/model; no bypass.
+
+H09. Save a scene
+WHY: Save a scene so you can reuse it.
+DO: In Actor Stage, open Backdrops. Click Portrait backgrounds to cycle scenery. Adjust camera framing and save a composition.
+CHECK: Reopen the saved composition and check the result. Local models and settings may vary by client.
+
+Detailed reference (optional):
+WHY: Light/background/camera tell viewers where to look. Stage light affects
+local models only; world photo tint is a different effect.
+DO: Backdrops: Studio, Forest, Twilight, Hall, Stars, black/green-screen or
+available native texture path; RGB tint adjusts background. Lighting: Neutral,
+Amber, Moon, Black; adjust key-light direction/elevation, intensity, ambient and
+RGB. Effects: local weather/fog where supported, film and masks. Director:
+orbit, elevation, distance, Aim height (true local vertical framing), field of
+view and pan; Lens Follow selected with Tracking height and Smooth/Instant,
+Stop tracking; paths override follow. Lens templates (Portrait study, Two-person
+conversation, Night watch, Hero reveal) replace working composition after two
+clicks. Lens speech/thought/narration panels: enter text, Apply text, set place/
+width, show/hide/clear. Cards: titles/captions, optional cached TRP3 identity.
+Review visible text before capture. Scenes > name > Save scene. Load selected
+or Delete twice; New empty scene twice clears working stage, not saved scenes.
+CHECK: Save then load, review actor/model fallbacks. Capture clean stage hides
+editor and guides; screenshot goes to WoW folder. Save before closing; unsaved
+composition isn't persisted across logout/reload. Stage does not change live weather.
+
+H10. Make a short animation
+WHY: Create a short sequence of changes in a local scene.
+DO: In Actor Stage, use the timeline to save a camera or model change at a second point in time. Preview it.
+CHECK: Stop the preview before editing. This is a local animation, not video recording or live character control.
+
+Detailed reference (optional):
+WHY: Keyframes are saved values at times; playback interpolates movement between
+keys to create a cinematic preview. This is not video capture.
+DO: Director: compose camera, enter travel time, + Record a key. Move camera,
+record destination with travel time from previous key. Go to/Update/Remove/
+Move keys; Smooth or Linear, optional Loop. 12 keys, up to 30s per transition.
+Whole-scene keys can include actor/light/caption changes. For independent timing,
+Tracks > Camera > time 0 > Record / update key; adjust Director, record at 4s.
+Tracks > Actor 1 > record at 0, move actor, record at 2s. Play tracks. Actor
+arrives at 2s, camera at 4s. Add Light, Atmosphere, Caption or other actor slots.
+Absolute times 0-120s; 16 keys per track, 128 total. First/last hold outside
+range; hard cut holds earlier value until destination key; discrete changes
+are not interpolated. Slot tracks follow slot numbers, not named identities.
+Scrub/Go to time, Stop, Clean playback previews fullscreen once. Old Director
+paths and Tracks run separately. Save scene to preserve both timelines.
+CHECK: Inspect at 2s and 4s; stop playback before editing. Clean preview hides
+controls and restores them afterward; click stage to stop where supported.
+Reduce motion if needed. Capture still images separately, no auto video.
+
+H11. Connect a picture to a story
+WHY: Connect a picture to a story or adventure.
+DO: Open Horizon from an eligible Campfire story or Quill scene. Create and save a composition; use the companion link to return.
+CHECK: No private notes are copied. A composition is not a screenshot file; other players need their own supported models.
+
+Detailed reference (optional):
+WHY: Illustrations help remember RP stories; presets allow collaboration without
+sharing private identity fields or altering another person's camera.
+DO: Stage > Story > Browse, pick saved Quill campaign/chapter/scene/encounter/
+module/quest/public recap or permitted CFT record. Select > Link selected; then
+Scenes > Save scene (linking alone does not save). Story > Linked lists images;
+load explicitly. Open source returns to companion, preserving working stage in
+session only. Storyboard orders saved scenes as visual beats, not automatic
+quest playback. Cards can use cached Self/target TRP3 identity, no remote edits.
+Share exports QH1 Scene/Pose/Prop/Camera/Lighting/Wardrobe/Template. Copy whole
+code; paste in Share > Import code twice; library copy not applied until chosen.
+Scene/template exports omit local links, cards/comic panels/caption tracks,
+GUIDs/non-prop names; templates substitute Self placeholders without outfits.
+Review authored data. Client-native model IDs may differ. Keep secure full WTF
+backup if you need local links and all saved data. No auto sharing or progress.
+CHECK: Private/Personal/Confidential CFT entries never available; current
+permissions rechecked, already captured pictures not erased. With companions
+absent, use standalone stage. /qh photo exit or /qh default recovers normal HUD;
+if combat blocks restore, wait until safe. Save first, /reload if needed; /qh
+status for conflict checks. Disable Horizon after normal Default/logout before
+uninstall. Never remove saved variables merely to restore view.
+
+H12. Try photo presets and timed shots
+WHY: Try a ready-made photo setup and take several stills.
+DO: Photo Studio > Advanced > Photo tools. Choose a recipe, Compare effects, or set a timed sequence. Start capture when ready.
+CHECK: Undo recipe restores supported settings. Cancel stops pending shots; combat also stops them.
+
+Detailed reference (optional):
+WHY: A recipe is a reusable starting arrangement of camera distance, shoulder
+framing, masks, guides and cosmetic effects. It does not move your character
+or perform an emote. Compare lets you see whether the effects improve the
+image; a timed sequence captures several chances at a fleeting expression.
+DO: In a safe place, /qh photo > Advanced > Photo tools > Choose scene / portrait.
+Search Tavern, select it. The tools close so you can inspect the result.
+Try Headshot, Full body, Group photo, Campfire, Night watch, Battlefield or
+Mounted portrait. Adjust your position and camera yourself; zoom/shoulder
+requests may be unavailable or clamped. A recipe is not a saved location.
+Open Photo tools > Undo recipe to request the previous composition (one
+recipe per session; cannot restore world position or camera yaw/pitch).
+Open Compare: effects on to temporarily remove tint, dimming, light lift and
+vignette; Compare: neutral restores the saved look. Masks/guides/caption remain.
+Use Reset color & light to permanently clear just those effects, or Reset
+guides / masks to restore Thirds/Free and remove letterbox. These do not
+reset camera or caption. Guide button also cycles Headroom (upper line and
+center), Portrait lines (vertical quarter lines and upper-third line), and
+Horizon (center level reference, not a spirit level or horizon detector).
+For stills: select Shots: 1, then 3 or 5; Gap: 3s or 5s. Close tools, set
+Timer to 3s, then Capture screenshot (or Start capture in Photo tools). The
+first shot uses Timer, later shots wait for native confirmation then the gap.
+The studio returns between shots. Guides/controls hide for each capture;
+comparison is cleared and saved effects are used. Press Cancel shot or the
+compact Cancel button between shots; Exit Photo also cancels future shots.
+Already saved pictures remain. Do not take other screenshots during a sequence.
+CHECK: Try 3 stills, watch the count, find them in Screenshots. Repeat and
+cancel after one; no further shots should be requested. Failed or unconfirmed
+shots stop the sequence. Combat, death, vehicles or mode change exit safely.
+No video or automated character actions. Return Shots to 1 for everyday use;
+count and gap are remembered. If you lose the HUD, /qh default. For the
+first run, use one shot and no extra addons. See REFERENCE for limitations.
+
+H13. Save favorite looks and poses
+WHY: Keep favorite views and reuse a pose.
+DO: Open Profiles in Advanced or pose recipes in Photo Studio. Save a named setup, then load it. Favorite useful emotes and films.
+CHECK: Loading a pose recipe does not perform its suggested emote. Export shares settings, not private notes or screenshots.
+
+Detailed reference (optional):
+WHAT: A profile saves your everyday HUD, camera and appearance preferences.
+A pose recipe saves a photographic composition and, optionally, a suggested
+emote (your most recently requested native emote). Neither is a screenshot.
+WHY: Save a comfortable travel view or a tavern portrait setup once, instead
+of repeatedly setting each slider. Favorites put common actions first.
+DO: Outside combat, type /qh. Choose Advanced, then Profiles > on the HUD & camera page.
+Type a new name (e.g. My Travel View), then Save current. A profile holds
+supported settings including camera offset, frame opacity and gameplay film.
+Close the dialog, change the shoulder slider, reopen Profiles, choose your
+saved name and click Load selected. Immersion stays enabled or disabled as
+before; enable it separately if you want the view to take effect. Undo / redo
+load swaps the last applied settings with the previous ones this session.
+For a duplicate, load an entry, type a different name and Save current.
+Names must be 1-40 letters/numbers/spaces/hyphens/underscores; there are 30
+profiles and 30 pose recipes. Delete selected requires a second click. A
+same-name save is refused to prevent replacing an existing entry by mistake.
+For portraits: /qh photo, choose a film and adjust the composition. Perform
+an emote such as Sit yourself. Open Photo tools >, click Favorite last emote
+and Favorite current film to toggle them. Favorites and up to ten recent
+native emotes move to the top of the searchable Actions list. Gameplay
+Appearance also has Favorite current film; the film favorites are shared.
+Use My pose recipes >, name the recipe, Save current. Change the film, reopen
+My pose recipes, select the saved recipe and Load selected. The emote is a
+suggestion only: pick it yourself in Actions; no emote or movement runs on
+load. Undo personal load / Redo personal load restore the last load, not
+every edit. Fine adjustments: On uses smaller slider steps for precision.
+For sharing: select a saved profile or pose, Export selected, select and copy
+the QHP1 text using Ctrl+A and Ctrl+C in the transfer box. On the receiving
+client open the matching profile or pose dialog, paste with Ctrl+V and use
+Import as new. It saves without applying. If a name already exists, rename
+line 3 of the transfer to a new valid name before importing. Share only with
+people you intend to; these text packages are not encrypted. Exports exclude
+private captions, raw recovery data, character sheets and stories. Nothing
+is broadcast; sharing is manual. Recipe camera results may differ by client.
+CHECK: Save/load a profile and undo it. Save a pose with a private caption,
+export and confirm that the caption is not in the transfer; load the recipe
+and confirm no new emote appears in chat. Try importing malformed text and
+check that nothing is saved. Minimize or capture and confirm the dialogs
+close. If you lose your HUD, /qh default. Existing bookmarks still work.
+
+H14. Share your card and inspect a friend
+WHY: Choose what other players see and inspect a friend's card.
+DO: /qh card > Optional details: choose eligible sheet fields or rumors. Review and publish if desired. Target a willing player and /qh inspect.
+CHECK: Use Request safety to block a name. Unpublish stops future sharing. Private notes are not included; artwork is optional.
+
+Detailed reference (optional):
+WHY: A public character introduction helps others find roleplay hooks without
+revealing your whole sheet or journal. A live model is not a screenshot.
+DO: /qh card or Home > Create / edit Roleplay Card. Set name, title, hook, rotate and zoom. Open Optional details for raise/lower, background and a Quill sheet, toggle individual
+fields, select up to three eligible Campfire rumors. Optional artwork ID is
+a short label only. Review exact card, then Publish. Target another publisher
+and /qh inspect (right-click menu only where supported). Request artwork if
+offered; owner may share externally. No automatic image download. See
+ROLEPLAY-CARD.txt for the full beginner walkthrough and field meanings.
+CHECK: Unpublished cards are unavailable. Editing, source revocation and sheet
+revisions invalidate approval. Private notes and restricted rumors are absent.
+Use Unpublish or /qh card unpublish; previously received copies may persist.
+Request safety blocks named characters and cancels pending exchanges. Artwork
+requests may be blocked directly from the prompt. If missing sources, clear them or choose None, then review. If no reply, check
+matching edition, publication and combat, then retry. /qh default restores HUD.
+
+H15. Start a roleplay session
+WHY: Use a quieter view for roleplay without losing your normal setup.
+DO: Type /qh rp. Choose Manual to start. Follow RP status can switch views when you go in or out of character. Choose Off to end.
+CHECK: Your normal view returns. /qh default stops automatic switching and restores the HUD when safe.
+
+Detailed reference (optional):
+WHY: Roleplay is playing a character in a shared story. The original Roleplay
+preset replaces base view settings; a Roleplay session is a temporary view
+that preserves your base profile. IC means in character; OOC means out of
+character. TRP3 is an optional addon for identity and roleplay status.
+DO: Outside combat and studios, type /qh on to enable immersion if needed.
+Set your preferred normal view, then /qh rp (or Settings > Roleplay session >,
+or the minimap right-click menu > Roleplay session). Click Start manually.
+The quest tracker and menus fade, action bars fade to zero (still usable),
+and the managed chat, player, target, party and buff frames return to their
+normal alpha. Player frame scale returns to its original size when permitted.
+The minimap remains partly visible unless Hide minimap completely is checked.
+Use roleplay shoulder framing moves the camera to the side you normally use;
+uncheck it for centered framing. Your base camera enable switch still applies.
+Use my gameplay film and light settings applies your existing Appearance
+color, light, vignette and letterbox values only during roleplay. Unchecked
+means no cosmetic gameplay overlay in this session. It is not a shader.
+Open Quill or Open Campfire opens the matching installed companion, if ready.
+Roleplay Card opens your own dossier; Inspect target requests a published card
+from the targeted player. Those actions require your click; the session itself
+never publishes a card, changes TRP3 status, sends messages or performs emotes.
+Click Done / preview to close controls; Esc also closes the controls.
+To end the session use /qh rp off or End / stop auto. Your base view returns.
+For optional automatic switching, open /qh rp and click Follow RP status (formerly Follow TRP3). Set your
+own TRP3 status to IC; wait a second. Switch OOC and the base view returns.
+Unknown, missing or unreadable status leaves the base view active. No TRP3 is
+needed for manual use. The automatic choice resets on reload/login; the three
+local options are saved. Settings > Keybindings > AddOns > Quiet Horizon has
+an optional Open Roleplay session controls binding; no key is assigned for you.
+CHECK: Compare your HUD before, during and after manual roleplay. Confirm your
+normal settings are unchanged. Try /qh reveal (12 seconds) if a map or frame
+is missing. During combat, vehicles and other safety states the managed HUD
+and film yield to safety; native protected changes may defer. Photo Studio
+and Actor Stage keep their own settings; status polling pauses during them.
+When combat ends, automatic mode rechecks the local status before resuming.
+Selecting a normal preset, loading a personal profile, /qh off or /qh default
+ends the session and stops auto switching. /qh default restores the original
+HUD/camera when permitted. If another UI addon owns a frame, Horizon leaves
+it alone. Live client behavior must be checked; no status is shared by this mode.
+
+H16. Try a storyteller's visual mood
+WHY: Try a storyteller's suggested visual mood.
+DO: Type /qh scene and enable invitations if wanted. When invited, preview or apply effects only; choose effects + camera only if you want that too.
+CHECK: Decline or /qh scene restore returns control. Effects expire and end in combat. Saved settings stay unchanged.
+
+Detailed reference (optional):
+WHY: An atmosphere is a temporary combination of screen color, dimming,
+light lift and vignette. It helps a shared scene feel distinct without changing
+quests, character actions, equipment, your HUD settings or the game's lighting.
+DO: Join a party with a storyteller using matching Quiet Horizon and Quill.
+Outside combat and studios, type /qh on, then /qh scene (also Roleplay session
+> Scene atmosphere). Click Invitations: OFF to enable receiving. This preference
+is saved; nobody can apply settings to you. Ask the storyteller to invite.
+A chat notice names the sender and recipe; open /qh scene within 30 seconds.
+Click Preview effects (15s) to try color/light without a camera change; it
+closes the menu and returns to your personal settings automatically. Reopen
+/qh scene before the invitation expires. Apply effects only changes only the
+screen overlays, while Apply effects + camera also suggests a shoulder offset
+if your camera is enabled and not managed by another addon. Neither moves your
+character, zooms, or changes your saved profile. Click Decline to dismiss; use
+Restore or /qh scene restore to end the applied atmosphere or preview anytime.
+CHECK: Begin with your preferred personal tint and camera. Receiving alone
+must not change them. Apply effects only, verify the camera is unchanged, and
+restore. Invite again after the sender ends the prior invitation; try camera
+opt-in. Preview lasts 15 seconds, applied atmosphere at most five minutes;
+leaving the sender's group, combat, changing worlds, opening a studio, selecting
+a standard view/profile or disabling invitations also ends it. /qh reveal
+pauses the overlay for 12 seconds; /qh default returns to the original HUD.
+The storyteller can end the last invitation, but you never depend on them to
+restore your view. No acceptance receipts are sent. If no notice appears,
+check matching edition, current party/raid, enabled immersion, reception toggle,
+combat, messaging restrictions and the sender's five-second cooldown.
+No Quill, TRP3 or Campfire is required on the recipient's side.
+
+H17. Keep multiple Roleplay Cards
+WHY: Keep more than one identity and reuse your designs.
+DO: /qh card > My cards. New card or Duplicate creates a draft. Select by name/number or Previous/Next. Export design or Import as new card.
+CHECK: Switching unpublishes the old card; review and publish again. BCP1 design imports do not include sheets, rumors or approval.
+
+Detailed reference (optional):
+WHY: A card represents a public introduction. A single game character may play
+more than one identity, disguise or alternate story. Separate drafts keep those
+identities distinct without replacing your previous work.
+DO: Type /qh card and open My cards. Click New card for an empty draft with
+full-body framing, or Duplicate to copy the current draft (including its local
+optional selections). Previous card and Next card change the active card. Or type an exact name or
+slot number and click Go. Close
+My cards to edit the name, title, invitation and portrait as in H01. Your edits
+are saved locally as you type. Only the active card can be shared. Switching,
+creating, duplicating, importing or deleting a card stops current publication;
+Review exact card and Publish again only when you are ready. The number on My
+cards tells you which card is active. Keep up to 30 cards per game character.
+To export, open My cards > Export design, then copy the selected BCP1 text with
+Ctrl+C into a local text file. To import, paste the entire text with Ctrl+V into
+the transfer box and click Import as new card. It creates a private new card
+without replacing any old one. The export includes public name, title, hook,
+background, model framing and portrait style, not the character model itself, private data,
+Quill sheet contents or IDs, Campfire rumors or IDs, artwork, blacklist or
+publication approval. Reconnect eligible sheet and rumor sources locally via
+Optional details. A different game character has its own library; import a
+design there to reuse it. This is not a complete saved-variable backup.
+CHECK: Create a practice alternate identity and switch back. Verify your old
+name and selections remain intact and neither identity is published until you
+review again. Export the first design and import it as a new draft; verify the
+name and framing match, but the optional sources are empty. To delete an active
+card, click Delete selected twice; at least one card must remain. Deletion is
+permanent unless you have a backup. Malformed or oversized import text is
+rejected without replacing any card. Existing single-card users keep their
+draft and selections after upgrading; review and publish again. Request safety
+continues to apply to all identities. A card already received cannot be recalled.
+
+H18. Style and inspect cards
+WHY: Style your card and read other players' public details.
+DO: /qh card: Pitch up/down tilts the model. In Portrait style, select a background or pose. Replay plays the selected animation again. Review and publish to share the pose choice. Target a player and /qh inspect.
+CHECK: Only the creator can adjust framing and style. Inspect shows a local model while waiting; retry or use /qh card diagnostics. Animations play without exact timing. Artwork is optional. Notes remain private.
+
+Detailed reference (optional):
+Right-drag pans both axes. Move left/right and up/down are alternatives. Full body resets framing. Walk and Run animate in place. Replay restarts the selected animation. Exact frames are no longer shared by Roleplay Cards. Previously frozen published cards need review and publication again.
+WHY: A full-body model introduces your character without extra downloads.
+Tabs separate public identity, character details and rumors; optional styling
+expresses personality without changing the live character or camera.
+DO: Open /qh card > Portrait style. Click Background,
+Border, Lighting or Model pose to cycle. Close the style panel to review and
+publish. Lighting and pose are local model-widget requests; unsupported models
+may look unchanged. Inspect a willing player's card via /qh inspect while
+targeting them, or right-click their unit menu if Inspect Roleplay Card is
+available. Open Overview, Character and Rumors to read each section. Missing
+sections mean the owner did not publish those fields. Rumors are not facts.
+Drag or scroll the model; changing the viewer's framing does not edit the owner.
+Optional artwork: the owner can enter a simple artwork ID (letters, numbers,
+underscore or hyphen). Request artwork asks the owner, not a download server.
+Only exchange files with people you trust. To display a supplied image, install
+a compatible power-of-two TGA manually before launching WoW at
+Interface/AddOns/BrokenCompassPortraits/<ID>.tga under your client folder.
+Click View local artwork only if you installed the matching file. If blank or
+wrong, choose Show model. The addon cannot confirm the file exists or matches
+the owner, download it, or display remote URLs. The default is always the model.
+CHECK: Verify the three tabs, then inspect again after the request cooldown.
+If no card arrives, confirm both users are on the same edition and current
+version, the owner published, the target is accessible and neither user blocked
+the other. /qh card diagnostics prints registration, transfer and last status
+without private card contents. Retry / inspect target makes a new request,
+never an automatic retry. Legacy right-click is capability-gated and may not
+work on all clients; use /qh inspect instead. Older builds may reject new
+portrait styles; update both clients. Imported BCP1 styles are private drafts.
+
+H19. Lock and undo photo changes
+WHY: Protect a good photo setup while trying other changes.
+DO: Photo Studio > Advanced > Photo tools > History & locks. Lock Camera, Color or Guides. Unlock all before using Undo or Redo.
+CHECK: History lasts for the photo session, not native mouse movement. Save a recipe or bookmark for later.
+
+Detailed reference (optional):
+WHY: A composition is the arrangement of camera distance, color and framing.
+History makes experimenting less risky. Locks preserve parts of a composition
+while you try a new recipe or change another group. Neither freezes your live
+character or the game world.
+DO: Open /qh photo, choose Advanced > Photo tools > History & locks.
+Click Close to return to Photo tools. Close that panel and click two different
+film treatments. Reopen History & locks and click Undo (the number is the
+available history count), then Redo. Try locking Color and return to the
+studio. A new recipe can still change unlocked groups but retains the saved
+film, tint strength, dimming, light lift and vignette. Camera locks Horizon's
+zoom, shoulder, vertical framing and orbit controls; Guides locks aspect,
+grid, letterbox, guide and caption settings. Click the group again to unlock.
+Unlock all groups before Undo or Redo. Each session keeps up to 30 recent
+composition changes; a new edit replaces the redo branch. History and locks
+clear when you leave Photo Studio. Save a bookmark or pose recipe for reuse.
+CHECK: Apply Amber then Moonlight; Undo should restore Amber, Redo Moonlight.
+With Color locked, try another film; the film should stay unchanged. If you
+cannot undo, unlock groups, stop the capture timer and leave combat. Native
+mouse camera movement, precise orbit/pitch, emotes, screenshot files, and
+Actor Stage changes are not a reversible editing history. Native zoom and
+framing requests are best effort; small changes may be grouped or recorded
+separately. /qh photo undo and /qh photo redo are alternative controls.
+Open WoW's Keybindings > AddOns > Quiet Horizon to assign optional keys for
+card editor, inspect target, cycle film, undo and redo. None are preassigned.
+/qh default restores the normal HUD; it does not undo a screenshot.
+
+H20. Move parts of the interface
+WHY: Move supported interface pieces without fighting other addons.
+DO: Type /qh layout. Pick a game control and move it or change its size. Reset selected puts it back.
+CHECK: If unavailable or protected, leave it alone. /qh layout reset clears changes; combat can defer restoration.
+
+Detailed reference (optional):
+WHY: HUD means the interface around the world view. A relative layout lets
+you make room for a character or quest without changing your existing native
+layout permanently. Some frames are protected, moved by other addons or
+anchored in complex ways; Horizon leaves these alone.
+DO: Type /qh layout, or open Horizon > Advanced > Appearance > Smart HUD &
+frame controls > HUD layout. Click the selected frame to cycle Player
+(position), Target, Quest tracker and Minimap cluster. Read its status first.
+In an enabled view, click Left, Right, Up or Down to move a supported frame
+by 10 UI units. Smaller/Larger adjust supported target, tracker or minimap
+scale by 5 percentage points (75-125% of original); the player frame's size
+still uses the existing Appearance control. Player position is independent.
+Click Reset selected to remove that frame's adjustment; /qh layout reset
+removes all new relative layouts. These preferences persist across logins,
+independently of named profiles. No other addon is required.
+CHECK: If a frame is supported, nudge it once, then Reset selected and verify
+it returns to its original position. Reveal or Default restores managed
+layouts when safe. Combat or Edit Mode prevents geometry writes; a reset
+requested in combat waits until safe. If a frame is unavailable, protected,
+uses multiple anchors, or has a detected layout addon, leave it unchanged.
+Horizon relinquishes a frame if another UI changes its position or scale;
+use the other addon's controls instead. Do not expect every client to expose
+these four frames safely. Smart HUD can now reveal utility on bag updates,
+player on equipment changes, target on health events, and bars on level-up.
+Map event reveals do not force-show a fully hidden native minimap. Smart HUD
+is optional and event-only; it does not read health or equipment values.
+
+PROFILE COMPANIONS 0.5.35: Optional profile references from MyRolePlay/MSP and TRP3, a Dossier tab, and cached RP status. Published portraits remain creator-controlled; personal notes stay private.
+Cache only: mouse over or open profiles in your chosen RP addon. No second profile broadcaster, no automatic requests.
+
+H21. Read a Roleplay Card and take notes
+WHY: Learn about a character and keep your own observations.
+DO: Target a player and type /qh inspect. Overview: name and introduction. Character: shared sheet details. Dossier: cached RP profile, local adventures and linked tales. Rumors: published gossip. Notes: your own observations.
+CHECK: Rumors are not proven facts. Notes save as you type and are never shared. Clear the text to delete a note. Dossier may be empty; open the player in MyRolePlay or TRP3 first. Notes work even without a published card.
+
+Detailed reference (optional):
+The Dossier uses public information already cached by your chosen RP addon and
+local adventure and tale associations. It does not request or change external
+profiles. Overview, Character and Rumors show information the card creator
+chose to publish when a card is available. Without a card, Overview may show
+a cached profile. The model remains a local preview until a card arrives.
+Notes are saved for your own playing character and the inspected character;
+no other player can see them through Horizon. Notes stay on this client, not
+in card exports. Portrait framing and style belong to the creator.
+
+H22. Customize or hide the quick bar
+WHY: Keep view controls easy to reach without filling your screen.
+DO: Type /qh bar settings. Choose Full for words, Compact for icons, Single for a menu, or Hidden. Drag :: to move; lock it when happy. Adjust size, idle opacity, orientation or hide during combat.
+CHECK: /qh bar restores a hidden bar. The minimap right-click menu can also show it. Use WoW Key Bindings > Quiet Horizon for optional shortcuts; no keys are assigned for you.
+
+H23. Exchange cards, dossiers and bundles
+WHY: Carry a character between clients without replacing your RP profile.
+DO: Type /qh exchange. Export card, dossier or bundle; choose what to include. To import, click Clear transfer, paste the full string, check its byte count, then Preview import and Import local copies. Select all lets you copy or replace text.
+CHECK: Imports are private drafts and new records. Review and publish separately. Link a dossier to a verified target only if you choose. Private notes and external profiles are never included.
+
+H24. Find your way with Connected Compass
+WHY: Open installed companion addons and find saved records in one place.
+DO: Type /bc. Home opens an installed addon; Search finds saved titles; Notices opens existing review screens. Relations uses Quiet Horizon: target a player, choose a category, write and save a private note.
+CHECK: Missing companions are optional. Notices never accept or send anything. Relationship records stay local and are not included in exports.
+
+H25. Save portrait looks and cinematic cuts
+WHY: Reuse card styling and photo compositions without changing your identity.
+DO: Type /bccinema. Name and save a portrait or location. List and apply a portrait by number. In Photo Studio Advanced save two composition bookmarks; reopen /bccinema, enter their numbers and Play photo cuts.
+CHECK: Cuts are three seconds apart, not free camera paths. Exit Photo restores managed camera settings. Applying a portrait unpublishes the draft; review and publish again.
+
+H26. Keep a private encounter history
+WHY: Remember meetings and link existing adventure or tale references.
+DO: Type /bcchronicle. Target a player, enter a title and notes. Optionally List sources and enter a source number before Save encounter. List or search titles; type target to filter the list.
+CHECK: History is private and local, keyed by character GUID. Deleted or restricted sources appear unavailable. No chat is harvested.

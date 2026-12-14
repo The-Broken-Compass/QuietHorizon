@@ -45,8 +45,18 @@ When upgrading, overwrite the `QuietHorizon` folder and leave `WTF` alone. Your 
 | `/qh bars hide`, `/qh bars show` | Hide or show the action bars |
 | `/qh graphics on`, `off`, `status` | Control the optional graphics preset |
 | `/qh minimap`, `/qh minimapreset` | Show or hide the minimap button, or reset its position |
+| `/qh card`, `/qh inspect` | Edit your public Roleplay Card, or inspect your target's |
+| `/qh exchange` | Character Exchange: copy or import a card bundle |
+| `/qh rp`, `/qh scene` | Roleplay session and Scene Director |
+| `/qh default` | Restore normal presentation |
+| `/qh tutorial` | Start or resume the guided lessons |
+| `/bccinema` | Cinema workspace: portrait presets, location bookmarks, timed photo cuts |
+| `/bcchronicle` | Private encounter history |
+| `/bc` | Connected Compass hub for the installed Broken Compass addons |
 | `/qh help` | List every command |
 | `/qh status` | Print the current mode and settings, for bug reports |
+
+The addon folder has `START-HERE.txt` (the lessons in text), `REFERENCE.txt` (full walkthroughs), `ROLEPLAY-CARD.txt` and `COLLECTION-START.txt`.
 
 There are key bindings for toggle, reveal, photo, stage, cycle view and capture under Key Bindings > AddOns.
 
